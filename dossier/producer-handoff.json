@@ -1,0 +1,2773 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "schema": "qualia.anatomy.producer-handoff/v1",
+  "job": "CARD-ARTERIES",
+  "assetId": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2:r3",
+  "producer": "w76-p5-card-systemic-arterial-tree",
+  "memberKey": "outputs/adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.10d",
+  "scope": "Native adult teaching systemic arterial tree with a trisinus aortic root, two early coronary approaches, aortic arch with its three great-vessel origins, both common-to-internal/external carotid courses and subclavian continuations, the descending thoracoabdominal aorta, celiac, superior and inferior mesenteric, paired renal origins, and bilateral iliac-to-femoral and profunda continuations.",
+  "openScope": "The teaching crop has finite terminal limits. The three target names denote registered regions of one connected arterial lumen. Full coronary distribution, distal cerebral and limb networks, histology and individualized anatomy remain outside the selected scope. Pulse-wave area modulation is a prescribed engineering demonstration. No pressure, velocity, diagnostic, patient, population, clinical-release, or visitor qualification is inferred. The whole 56-grid is contextual. Its nearest-node replay is positive for 345 out of 396 exact positive ostial witnesses. Each named scoring window has a separately registered signed route and finite teaching cut limits.",
+  "reopenMatch": true,
+  "threeViews": {
+    "front": {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/preview/front-view-assumed.png",
+      "sha256": "7edeff82b31c80a23017295efcc9ab1cc7af5c7e43c73e101a2ef8b2d1b6367d",
+      "bytes": 209570
+    },
+    "side": {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/preview/side-view-assumed.png",
+      "sha256": "2ccd0264d29401ff64bf55ba695887477adabcbbdaaf1d8bb0472dc35429c1e2",
+      "bytes": 190881
+    },
+    "threeQuarter": {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "3a510f6872b9d85474f5eb9fa65aed0f920a67a274ea41d1a346fceda69ec957",
+      "bytes": 224653
+    }
+  },
+  "strictHmc": {
+    "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/strict/adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.hmc",
+    "sha256": "393d1b4be7bdcb85dc0527b0e23fdd332082029acf66812949094bab4e3eec2d",
+    "bytes": 28709607
+  },
+  "targetReviews": {
+    "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2:r3#ascending-arch-thoracoabdominal-aortic-lumen": {
+      "mode": "enclosed",
+      "member": "outputs/sections/axial-descending-aorta-y60mm.json",
+      "sourceSha256": "b8a441516289738bb432cc6654fd457ffed4bd4ae76b8c8936bb2dfc4bdd9c28",
+      "genuineLumenTriangles": 4561,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 169,
+      "boundaryComparison": {
+        "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+        "license": "CC BY-NC-ND 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "field": {
+          "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-a/aortic-pick/export/aortic-pick.sdfb",
+          "sha256": "35484740931349e21a3956a0ce647461e9a41605f5df7bd18470f8a04dd3ca30",
+          "bytes": 233920
+        },
+        "leaf": {
+          "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-a/aortic-pick/export/aortic-pick.10d",
+          "sha256": "b8a441516289738bb432cc6654fd457ffed4bd4ae76b8c8936bb2dfc4bdd9c28",
+          "bytes": 258112
+        },
+        "descriptor": {
+          "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-a/aortic-pick/export/sections/axial-descending-aorta-y60mm.json",
+          "sha256": "db89d039f37d324e3628ba48551fe86c8b49b5c7c2e6a135da7aa0d3da67bb52",
+          "bytes": 1386
+        },
+        "planeABCD": [
+          0.0,
+          1.0,
+          0.0,
+          -0.06
+        ],
+        "wallTriangles": 2868,
+        "rawLumenTriangles": 4730,
+        "trianglesWithAllVerticesInRealLumen": 4561,
+        "excludedBoundaryTriangles": 169,
+        "closedNativeComponents": [
+          {
+            "nativeTriangles": 4730,
+            "centroidInsideRealFluid": 4730
+          }
+        ],
+        "offTargetComponents": 0,
+        "exactNativeAreasMm2": [
+          263.0159496582
+        ]
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/native-arterial-topology.json",
+          "sha256": "97720a7c57dd5a335d52bb826efee1a01e68125c8df0b89bccfb094f8cfa378b",
+          "bytes": 13232
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/native-signed-ostial-routes.json",
+          "sha256": "9e3c17b7ceb2ef62c8d9c7eb879c3fea8b82ffd358c9d63a30bc85a576369fee",
+          "bytes": 128281
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/native-regional-cut-proof.json",
+          "sha256": "76cce49c477746aab4ffb9c481172db9998855fc96c199b44466295cd7b3bce0",
+          "bytes": 58189
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/iliac-native-alias-diagnostic.json",
+          "sha256": "2f043af0b790fc49430f34bf9f88420da91a54c5f91c06414d650361c37e95b1",
+          "bytes": 3075
+        }
+      ],
+      "supportingRegisteredPicks": [
+        {
+          "local": "aortic-pick",
+          "signedRoute": {
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-a/aortic-pick/export/aortic-pick.sdfb",
+              "sha256": "35484740931349e21a3956a0ce647461e9a41605f5df7bd18470f8a04dd3ca30",
+              "bytes": 233920
+            },
+            "nativeAxes": [
+              48,
+              48,
+              48
+            ],
+            "nativeLevel": 0,
+            "nativeSpacingMm": [
+              0.6983398925513029,
+              1.1564779561012983,
+              0.6771713960915804
+            ],
+            "positiveNodes": 18507,
+            "touchesNativeExterior": false,
+            "allAnchorsReached": true,
+            "landmarks": [
+              {
+                "anchorMm": [
+                  19.0,
+                  50.0,
+                  -37.0
+                ],
+                "signedDistanceMm": 4.625911743843858,
+                "reached": true,
+                "route": [
+                  {
+                    "xYZMetres": [
+                      0.018712539225816727,
+                      0.04987592110410333,
+                      -0.03666781145147979
+                    ],
+                    "signedDistanceMetres": 0.004625911743843858
+                  }
+                ]
+              },
+              {
+                "anchorMm": [
+                  19.875,
+                  61.3125,
+                  -37.375
+                ],
+                "signedDistanceMm": 4.625911743843858,
+                "reached": true,
+                "route": [
+                  {
+                    "xYZMetres": [
+                      0.018712539225816727,
+                      0.04987592110410333,
+                      -0.03666781145147979
+                    ],
+                    "signedDistanceMetres": 0.004625911743843858
+                  },
+                  {
+                    "xYZMetres": [
+                      0.018712539225816727,
+                      0.04987592110410333,
+                      -0.03734498284757137
+                    ],
+                    "signedDistanceMetres": 0.004625911743843858
+                  },
+                  {
+                    "xYZMetres": [
+                      0.018712539225816727,
+                      0.051032399060204625,
+                      -0.03734498284757137
+                    ],
+                    "signedDistanceMetres": 0.004625911743843858
+                  },
+                  {
+                    "xYZMetres": [
+                      0.018712539225816727,
+                      0.05218887701630592,
+                      -0.03734498284757137
+                    ],
+                    "signedDistanceMetres": 0.004625911743843858
+                  },
+                  {
+                    "xYZMetres": [
+                      0.018712539225816727,
+                      0.05334535497240722,
+                      -0.03734498284757137
+                    ],
+                    "signedDistanceMetres": 0.004625911743843858
+                  },
+                  {
+                    "xYZMetres": [
+                      0.018712539225816727,
+                      0.05450183292850852,
+                      -0.03734498284757137
+                    ],
+                    "signedDistanceMetres": 0.004625911743843858
+                  },
+                  {
+                    "xYZMetres": [
+                      0.018712539225816727,
+                      0.05565831088460982,
+                      -0.03734498284757137
+                    ],
+                    "signedDistanceMetres": 0.004625911743843858
+                  },
+                  {
+                    "xYZMetres": [
+                      0.018712539225816727,
+                      0.05681478884071112,
+                      -0.03734498284757137
+                    ],
+                    "signedDistanceMetres": 0.004625911743843858
+                  },
+                  {
+                    "xYZMetres": [
+                      0.018712539225816727,
+                      0.057971266796812415,
+                      -0.03734498284757137
+                    ],
+                    "signedDistanceMetres": 0.004625911743843858
+                  },
+                  {
+                    "xYZMetres": [
+                      0.018712539225816727,
+                      0.05912774475291371,
+                      -0.03734498284757137
+                    ],
+                    "signedDistanceMetres": 0.004625911743843858
+                  },
+                  {
+                    "xYZMetres": [
+                      0.01941087911836803,
+                      0.06028422270901501,
+                      -0.03734498284757137
+                    ],
+                    "signedDistanceMetres": 0.004625911743843858
+                  },
+                  {
+                    "xYZMetres": [
+                      0.020109219010919333,
+                      0.06144070066511631,
+                      -0.03734498284757137
+                    ],
+                    "signedDistanceMetres": 0.004625911743843858
+                  }
+                ]
+              },
+              {
+                "anchorMm": [
+                  18.592592592592595,
+                  42.629629629629655,
+                  -36.925925925925924
+                ],
+                "signedDistanceMm": 4.625911743843858,
+                "reached": true,
+                "route": [
+                  {
+                    "xYZMetres": [
+                      0.018712539225816727,
+                      0.04987592110410333,
+                      -0.03666781145147979
+                    ],
+                    "signedDistanceMetres": 0.004625911743843858
+                  },
+                  {
+                    "xYZMetres": [
+                      0.018712539225816727,
+                      0.04871944314800203,
+                      -0.03666781145147979
+                    ],
+                    "signedDistanceMetres": 0.004625911743843858
+                  },
+                  {
+                    "xYZMetres": [
+                      0.018712539225816727,
+                      0.04756296519190073,
+                      -0.03666781145147979
+                    ],
+                    "signedDistanceMetres": 0.004625911743843858
+                  },
+                  {
+                    "xYZMetres": [
+                      0.018712539225816727,
+                      0.04640648723579943,
+                      -0.03666781145147979
+                    ],
+                    "signedDistanceMetres": 0.004625911743843858
+                  },
+                  {
+                    "xYZMetres": [
+                      0.018712539225816727,
+                      0.04525000927969813,
+                      -0.03666781145147979
+                    ],
+                    "signedDistanceMetres": 0.004625911743843858
+                  },
+                  {
+                    "xYZMetres": [
+                      0.018712539225816727,
+                      0.044093531323596835,
+                      -0.03666781145147979
+                    ],
+                    "signedDistanceMetres": 0.004625911743843858
+                  },
+                  {
+                    "xYZMetres": [
+                      0.018712539225816727,
+                      0.04293705336749554,
+                      -0.03666781145147979
+                    ],
+                    "signedDistanceMetres": 0.004625911743843858
+                  }
+                ]
+              }
+            ],
+            "negativeTissueWitness": {
+              "coordinateMm": [
+                20.669072252966128,
+                50.09545806841233,
+                -26.895331348314443
+              ],
+              "signedDistanceMm": -0.7699735297990173
+            }
+          },
+          "registeredGeometry": {
+            "physicalFullSource": {
+              "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-f/geometry-offset/export/anatomy.10d",
+              "sha256": "caba64a2d2475e7336be03d21aa8286a4310b3c98b0cb2e744b4057009c7fbef",
+              "bytes": 367744
+            },
+            "nativeLocalSource": {
+              "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-a/aortic-pick/export/aortic-pick.10d",
+              "sha256": "b8a441516289738bb432cc6654fd457ffed4bd4ae76b8c8936bb2dfc4bdd9c28",
+              "bytes": 258112
+            },
+            "exactCoordinateMap": "identity in metre anatomical frame",
+            "verifiedOriginalInteriorRingVertices": 576,
+            "maximumNativeVertexDepartureM": 6.093788102760823e-06,
+            "cropExtentM": {
+              "min": [
+                0.00734906240284125,
+                0.0284334073291476,
+                -0.049597094332216325
+              ],
+              "max": [
+                0.03217103632280357,
+                0.07478786706502075,
+                -0.025770039594087066
+              ]
+            },
+            "scope": "Checked all retained original section-ring vertices on both walls. Only the terminal strip and teaching closure caps are cropped."
+          },
+          "role": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2:r3#ascending-arch-thoracoabdominal-aortic-lumen",
+          "boundaryComparison": {
+            "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+            "license": "CC BY-NC-ND 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-a/aortic-pick/export/aortic-pick.sdfb",
+              "sha256": "35484740931349e21a3956a0ce647461e9a41605f5df7bd18470f8a04dd3ca30",
+              "bytes": 233920
+            },
+            "leaf": {
+              "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-a/aortic-pick/export/aortic-pick.10d",
+              "sha256": "b8a441516289738bb432cc6654fd457ffed4bd4ae76b8c8936bb2dfc4bdd9c28",
+              "bytes": 258112
+            },
+            "descriptor": {
+              "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-a/aortic-pick/export/sections/axial-descending-aorta-y60mm.json",
+              "sha256": "db89d039f37d324e3628ba48551fe86c8b49b5c7c2e6a135da7aa0d3da67bb52",
+              "bytes": 1386
+            },
+            "planeABCD": [
+              0.0,
+              1.0,
+              0.0,
+              -0.06
+            ],
+            "wallTriangles": 2868,
+            "rawLumenTriangles": 4730,
+            "trianglesWithAllVerticesInRealLumen": 4561,
+            "excludedBoundaryTriangles": 169,
+            "closedNativeComponents": [
+              {
+                "nativeTriangles": 4730,
+                "centroidInsideRealFluid": 4730
+              }
+            ],
+            "offTargetComponents": 0,
+            "exactNativeAreasMm2": [
+              263.0159496582
+            ]
+          }
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2:r3#carotid-subclavian-brachiocephalic-arterial-lumen": {
+      "mode": "enclosed",
+      "member": "outputs/sections/axial-left-common-carotid-y395mm.json",
+      "sourceSha256": "089410a1dcba741f7eebf76f00bc2429403c814319f591fa4fb59d22c451604a",
+      "genuineLumenTriangles": 5751,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 209,
+      "boundaryComparison": {
+        "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+        "license": "CC BY-NC-ND 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "field": {
+          "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/great-carotid-pick-refine/export/great-carotid-pick.sdfb",
+          "sha256": "88f1127f444ac088f9d355aded4515f7cf8bef8b293ad2908da4864c8bb9c05e",
+          "bytes": 1979200
+        },
+        "leaf": {
+          "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/great-carotid-pick-refine/export/great-carotid-pick.10d",
+          "sha256": "089410a1dcba741f7eebf76f00bc2429403c814319f591fa4fb59d22c451604a",
+          "bytes": 2006528
+        },
+        "descriptor": {
+          "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/great-carotid-pick-refine/export/sections/axial-left-common-carotid-y395mm.json",
+          "sha256": "8d1be0793584a16273ee337e03a3fe61d187010b473889d1411d09f478de766d",
+          "bytes": 1408
+        },
+        "planeABCD": [
+          0.0,
+          1.0,
+          0.0,
+          -0.395
+        ],
+        "wallTriangles": 5986,
+        "rawLumenTriangles": 5960,
+        "trianglesWithAllVerticesInRealLumen": 5751,
+        "excludedBoundaryTriangles": 209,
+        "closedNativeComponents": [
+          {
+            "nativeTriangles": 5960,
+            "centroidInsideRealFluid": 5960
+          }
+        ],
+        "offTargetComponents": 0,
+        "exactNativeAreasMm2": [
+          63.049432688
+        ]
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/native-arterial-topology.json",
+          "sha256": "97720a7c57dd5a335d52bb826efee1a01e68125c8df0b89bccfb094f8cfa378b",
+          "bytes": 13232
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/native-signed-ostial-routes.json",
+          "sha256": "9e3c17b7ceb2ef62c8d9c7eb879c3fea8b82ffd358c9d63a30bc85a576369fee",
+          "bytes": 128281
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/native-regional-cut-proof.json",
+          "sha256": "76cce49c477746aab4ffb9c481172db9998855fc96c199b44466295cd7b3bce0",
+          "bytes": 58189
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/iliac-native-alias-diagnostic.json",
+          "sha256": "2f043af0b790fc49430f34bf9f88420da91a54c5f91c06414d650361c37e95b1",
+          "bytes": 3075
+        }
+      ],
+      "supportingRegisteredPicks": [
+        {
+          "local": "great-carotid-pick",
+          "signedRoute": {
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/great-carotid-pick-refine/export/great-carotid-pick.sdfb",
+              "sha256": "88f1127f444ac088f9d355aded4515f7cf8bef8b293ad2908da4864c8bb9c05e",
+              "bytes": 1979200
+            },
+            "nativeAxes": [
+              95,
+              95,
+              95
+            ],
+            "nativeLevel": 1,
+            "nativeSpacingMm": [
+              0.33664493821561337,
+              1.182279083877802,
+              0.26674437685869634
+            ],
+            "positiveNodes": 59468,
+            "touchesNativeExterior": false,
+            "allAnchorsReached": true,
+            "landmarks": [
+              {
+                "anchorMm": [
+                  21.696,
+                  391.368,
+                  15.744
+                ],
+                "signedDistanceMm": 4.342468129152621,
+                "reached": true,
+                "route": [
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.39108794182538986,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.004342468129152621
+                  }
+                ]
+              },
+              {
+                "anchorMm": [
+                  15.820964800076764,
+                  352.2213633981443,
+                  15.702429390811213
+                ],
+                "signedDistanceMm": 4.567616038002598,
+                "reached": true,
+                "route": [
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.39108794182538986,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.004342468129152621
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.38990566274151206,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.004254718174934169
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.38872338365763426,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.004133773336718605
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.38754110457375646,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.004007921428694772
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.38635882548987865,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.003882358171836131
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.38517654640600085,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.003756506263812298
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.38399426732212305,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.003613912588207313
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.38281198823824525,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.003460927470655406
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.38162970915436745,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.0033076537019383068
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.38044743007048965,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.0031546685843863997
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.37926515098661184,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.0030016834668344927
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.37808287190273404,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.0028486983492825857
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.37690059281885624,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.002680414719975488
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.37571831373497844,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.002505492113868968
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.37453603465110064,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.0023305695077624478
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.37335375556722283,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.0021556469016559276
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.37217147648334503,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.0019807242955494075
+                  },
+                  {
+                    "xYZMetres": [
+                      0.021330317482352257,
+                      0.37098919739946723,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.0021230293199892003
+                  },
+                  {
+                    "xYZMetres": [
+                      0.020993672544136643,
+                      0.36980691831558943,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.002261004576951109
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02065702760592103,
+                      0.3686246392317116,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.0023992684850782098
+                  },
+                  {
+                    "xYZMetres": [
+                      0.020320382667705417,
+                      0.3674423601478338,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.0025375323932053107
+                  },
+                  {
+                    "xYZMetres": [
+                      0.019983737729489803,
+                      0.366260081063956,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.0026755076501672193
+                  },
+                  {
+                    "xYZMetres": [
+                      0.01964709279127419,
+                      0.3650778019800782,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.0028192559304329734
+                  },
+                  {
+                    "xYZMetres": [
+                      0.019310447853058577,
+                      0.3638955228962004,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.0029826324899318024
+                  },
+                  {
+                    "xYZMetres": [
+                      0.018973802914842963,
+                      0.3627132438123226,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.0031462977005958237
+                  },
+                  {
+                    "xYZMetres": [
+                      0.01863715797662735,
+                      0.3615309647284448,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.0032998601204781153
+                  },
+                  {
+                    "xYZMetres": [
+                      0.018300513038411736,
+                      0.360348685644567,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.0034479381682217536
+                  },
+                  {
+                    "xYZMetres": [
+                      0.017963868100196123,
+                      0.3591664065606892,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.00362112886733712
+                  },
+                  {
+                    "xYZMetres": [
+                      0.01762722316198051,
+                      0.3579841274768114,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.0038191435666590223
+                  },
+                  {
+                    "xYZMetres": [
+                      0.017290578223764896,
+                      0.3568018483929336,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.004017158265980925
+                  },
+                  {
+                    "xYZMetres": [
+                      0.016953933285549283,
+                      0.3556195693090558,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.004214884314137635
+                  },
+                  {
+                    "xYZMetres": [
+                      0.01661728834733367,
+                      0.354437290225178,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.0043947139900524235
+                  },
+                  {
+                    "xYZMetres": [
+                      0.016280643409118056,
+                      0.3532550111413002,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.004571945805480482
+                  },
+                  {
+                    "xYZMetres": [
+                      0.015943998470902443,
+                      0.3520727320574224,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.004567616038002598
+                  }
+                ]
+              },
+              {
+                "anchorMm": [
+                  24.625,
+                  432.625,
+                  12.5
+                ],
+                "signedDistanceMm": 4.186019197618407,
+                "reached": true,
+                "route": [
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.39108794182538986,
+                      0.015642345853848383
+                    ],
+                    "signedDistanceMetres": 0.004342468129152621
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.39108794182538986,
+                      0.015375601476989686
+                    ],
+                    "signedDistanceMetres": 0.004078063661836495
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.39108794182538986,
+                      0.01510885710013099
+                    ],
+                    "signedDistanceMetres": 0.0038133705433551768
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.39108794182538986,
+                      0.014842112723272294
+                    ],
+                    "signedDistanceMetres": 0.0035489660760390507
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.39108794182538986,
+                      0.014575368346413597
+                    ],
+                    "signedDistanceMetres": 0.0032842729575577323
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.39108794182538986,
+                      0.014308623969554901
+                    ],
+                    "signedDistanceMetres": 0.003019868490241606
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.39108794182538986,
+                      0.014041879592696205
+                    ],
+                    "signedDistanceMetres": 0.002755175371760288
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.39108794182538986,
+                      0.013775135215837508
+                    ],
+                    "signedDistanceMetres": 0.0024907709044441617
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.39108794182538986,
+                      0.013508390838978812
+                    ],
+                    "signedDistanceMetres": 0.0022263664371280356
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.39108794182538986,
+                      0.013241646462120116
+                    ],
+                    "signedDistanceMetres": 0.0019616733186467172
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.39108794182538986,
+                      0.01297490208526142
+                    ],
+                    "signedDistanceMetres": 0.0016972688513305911
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.39108794182538986,
+                      0.012708157708402723
+                    ],
+                    "signedDistanceMetres": 0.0014325757328492728
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.39108794182538986,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0011681712655331467
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.39227022090926766,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0012077164751644887
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.39345249999314547,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0012489935917869843
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.39463477907702327,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.00129027070840948
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.39581705816090107,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0013315478250319757
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.39699933724477887,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0013728249416544713
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.3981816163286567,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.001414102058276967
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.3993638954125345,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0014663479191767692
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.4005461744964123,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0015154186172594564
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.4017284535802901,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0015278306173627243
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.4029107326641679,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0015402426174659922
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.4040930117480457,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0015529432687344524
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.4052752908319235,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0015653552688377204
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.4064575699158013,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0015872927573923334
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.4076398489996791,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0016124054087640616
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.4088221280835569,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.001637806711300982
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.4100044071674347,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0016629193626727101
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.4111866862513125,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0016542598277169418
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.4123689653351903,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0016372294089705974
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.4135512444190681,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0016300131298407905
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.4147335235029459,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0016256833623629063
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.4159158025868237,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0016213535948850222
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.4170980816707015,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.001617023827407138
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.4182803607545793,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0016126940599292539
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.4194626398384571,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.001619044385563484
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.4206449189223349,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0015988388040000245
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02166696242056787,
+                      0.4218271980062127,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0015769013154454115
+                  },
+                  {
+                    "xYZMetres": [
+                      0.022003607358783484,
+                      0.4230094770900905,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0018655524806376889
+                  },
+                  {
+                    "xYZMetres": [
+                      0.022340252296999097,
+                      0.4241917561739683,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0021542036458299663
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02267689723521471,
+                      0.4253740352578461,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0024428548110222437
+                  },
+                  {
+                    "xYZMetres": [
+                      0.023013542173430324,
+                      0.4265563143417239,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0027444952786481736
+                  },
+                  {
+                    "xYZMetres": [
+                      0.023350187111645937,
+                      0.4277385934256017,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0030628775138552555
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02368683204986155,
+                      0.4289208725094795,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.0033809710978971452
+                  },
+                  {
+                    "xYZMetres": [
+                      0.024023476988077164,
+                      0.4301031515933573,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.003687518635331344
+                  },
+                  {
+                    "xYZMetres": [
+                      0.024360121926292777,
+                      0.4312854306772351,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.003993200219269966
+                  },
+                  {
+                    "xYZMetres": [
+                      0.02469676686450839,
+                      0.43246770976111293,
+                      0.012441413331544027
+                    ],
+                    "signedDistanceMetres": 0.004186019197618407
+                  }
+                ]
+              }
+            ],
+            "negativeTissueWitness": {
+              "coordinateMm": [
+                21.450997959480894,
+                391.64084772451133,
+                21.128523769542632
+              ],
+              "signedDistanceMm": -0.7600185179512664
+            }
+          },
+          "registeredGeometry": {
+            "physicalFullSource": {
+              "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-f/geometry-offset/export/anatomy.10d",
+              "sha256": "caba64a2d2475e7336be03d21aa8286a4310b3c98b0cb2e744b4057009c7fbef",
+              "bytes": 367744
+            },
+            "nativeLocalSource": {
+              "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/great-carotid-pick-refine/export/great-carotid-pick.10d",
+              "sha256": "089410a1dcba741f7eebf76f00bc2429403c814319f591fa4fb59d22c451604a",
+              "bytes": 2006528
+            },
+            "exactCoordinateMap": "identity in metre anatomical frame",
+            "verifiedOriginalInteriorRingVertices": 540,
+            "maximumNativeVertexDepartureM": 6.007711077911274e-06,
+            "cropExtentM": {
+              "min": [
+                0.007151490706021152,
+                0.338338543829679,
+                0.005504893736258588
+              ],
+              "max": [
+                0.03079611426552889,
+                0.44147275600728925,
+                0.022578865411941575
+              ]
+            },
+            "scope": "Checked all retained original section-ring vertices on both walls. Only the terminal strip and teaching closure caps are cropped."
+          },
+          "role": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2:r3#carotid-subclavian-brachiocephalic-arterial-lumen",
+          "boundaryComparison": {
+            "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+            "license": "CC BY-NC-ND 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/great-carotid-pick-refine/export/great-carotid-pick.sdfb",
+              "sha256": "88f1127f444ac088f9d355aded4515f7cf8bef8b293ad2908da4864c8bb9c05e",
+              "bytes": 1979200
+            },
+            "leaf": {
+              "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/great-carotid-pick-refine/export/great-carotid-pick.10d",
+              "sha256": "089410a1dcba741f7eebf76f00bc2429403c814319f591fa4fb59d22c451604a",
+              "bytes": 2006528
+            },
+            "descriptor": {
+              "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/great-carotid-pick-refine/export/sections/axial-left-common-carotid-y395mm.json",
+              "sha256": "8d1be0793584a16273ee337e03a3fe61d187010b473889d1411d09f478de766d",
+              "bytes": 1408
+            },
+            "planeABCD": [
+              0.0,
+              1.0,
+              0.0,
+              -0.395
+            ],
+            "wallTriangles": 5986,
+            "rawLumenTriangles": 5960,
+            "trianglesWithAllVerticesInRealLumen": 5751,
+            "excludedBoundaryTriangles": 209,
+            "closedNativeComponents": [
+              {
+                "nativeTriangles": 5960,
+                "centroidInsideRealFluid": 5960
+              }
+            ],
+            "offTargetComponents": 0,
+            "exactNativeAreasMm2": [
+              63.049432688
+            ]
+          }
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2:r3#visceral-renal-iliac-bifurcation-arterial-lumen": {
+      "mode": "enclosed",
+      "member": "outputs/sections/axial-right-renal-artery-y13mm.json",
+      "sourceSha256": "48c699d6e3ab677e3881b0f1e2b7fe982bee2c32af2a522e8cf669a97e481cbf",
+      "genuineLumenTriangles": 12683,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 665,
+      "boundaryComparison": {
+        "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+        "license": "CC BY-NC-ND 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "field": {
+          "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/renal-pick-refine/export/renal-pick.sdfb",
+          "sha256": "89604a742b14cf0962e14e494692b1e37da0e83a0819fc308c42876163853913",
+          "bytes": 1382464
+        },
+        "leaf": {
+          "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/renal-pick-refine/export/renal-pick.10d",
+          "sha256": "48c699d6e3ab677e3881b0f1e2b7fe982bee2c32af2a522e8cf669a97e481cbf",
+          "bytes": 1397888
+        },
+        "descriptor": {
+          "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/renal-pick-refine/export/sections/axial-right-renal-artery-y13mm.json",
+          "sha256": "638ccd4a4dc3d6b2acdc6d302300deded03dd72724365b6346152345f0fdddf6",
+          "bytes": 1390
+        },
+        "planeABCD": [
+          0.0,
+          1.0,
+          0.0,
+          0.013
+        ],
+        "wallTriangles": 9446,
+        "rawLumenTriangles": 13348,
+        "trianglesWithAllVerticesInRealLumen": 12683,
+        "excludedBoundaryTriangles": 665,
+        "closedNativeComponents": [
+          {
+            "nativeTriangles": 13348,
+            "centroidInsideRealFluid": 13345
+          }
+        ],
+        "offTargetComponents": 0,
+        "exactNativeAreasMm2": [
+          252.31093582765
+        ]
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/native-arterial-topology.json",
+          "sha256": "97720a7c57dd5a335d52bb826efee1a01e68125c8df0b89bccfb094f8cfa378b",
+          "bytes": 13232
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/native-signed-ostial-routes.json",
+          "sha256": "9e3c17b7ceb2ef62c8d9c7eb879c3fea8b82ffd358c9d63a30bc85a576369fee",
+          "bytes": 128281
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/native-regional-cut-proof.json",
+          "sha256": "76cce49c477746aab4ffb9c481172db9998855fc96c199b44466295cd7b3bce0",
+          "bytes": 58189
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/iliac-native-alias-diagnostic.json",
+          "sha256": "2f043af0b790fc49430f34bf9f88420da91a54c5f91c06414d650361c37e95b1",
+          "bytes": 3075
+        }
+      ],
+      "supportingRegisteredPicks": [
+        {
+          "local": "renal-pick",
+          "signedRoute": {
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/renal-pick-refine/export/renal-pick.sdfb",
+              "sha256": "89604a742b14cf0962e14e494692b1e37da0e83a0819fc308c42876163853913",
+              "bytes": 1382464
+            },
+            "nativeAxes": [
+              95,
+              95,
+              95
+            ],
+            "nativeLevel": 1,
+            "nativeSpacingMm": [
+              0.6117921438999474,
+              0.20606764883268625,
+              0.2614322875160724
+            ],
+            "positiveNodes": 36440,
+            "touchesNativeExterior": false,
+            "allAnchorsReached": true,
+            "landmarks": [
+              {
+                "anchorMm": [
+                  -25.07407407407407,
+                  -13.0,
+                  -25.185185185185187
+                ],
+                "signedDistanceMm": 2.8842937254580647,
+                "reached": true,
+                "route": [
+                  {
+                    "xYZMetres": [
+                      -0.02528255304787308,
+                      -0.012964929934241809,
+                      -0.025073160039028153
+                    ],
+                    "signedDistanceMetres": 0.0028842937254580647
+                  }
+                ]
+              },
+              {
+                "anchorMm": [
+                  -14.000189121743812,
+                  -12.999818425054606,
+                  -28.00068437814078
+                ],
+                "signedDistanceMm": 2.967043529906732,
+                "reached": true,
+                "route": [
+                  {
+                    "xYZMetres": [
+                      -0.02528255304787308,
+                      -0.012964929934241809,
+                      -0.025073160039028153
+                    ],
+                    "signedDistanceMetres": 0.0028842937254580647
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.02528255304787308,
+                      -0.012964929934241809,
+                      -0.025334592326544225
+                    ],
+                    "signedDistanceMetres": 0.0027743589672013513
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.02528255304787308,
+                      -0.012964929934241809,
+                      -0.025596024614060298
+                    ],
+                    "signedDistanceMetres": 0.002518790527830106
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.02528255304787308,
+                      -0.012964929934241809,
+                      -0.02585745690157637
+                    ],
+                    "signedDistanceMetres": 0.0022632220884588605
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.02528255304787308,
+                      -0.012964929934241809,
+                      -0.026118889189092442
+                    ],
+                    "signedDistanceMetres": 0.0020081017527218137
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.02528255304787308,
+                      -0.012964929934241809,
+                      -0.026380321476608515
+                    ],
+                    "signedDistanceMetres": 0.0017544750957654287
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.02528255304787308,
+                      -0.012964929934241809,
+                      -0.026641753764124587
+                    ],
+                    "signedDistanceMetres": 0.0015012965424432423
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.02528255304787308,
+                      -0.012964929934241809,
+                      -0.02690318605164066
+                    ],
+                    "signedDistanceMetres": 0.001248267356999122
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.02528255304787308,
+                      -0.012964929934241809,
+                      -0.027164618339156732
+                    ],
+                    "signedDistanceMetres": 0.0009950888036769356
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.02528255304787308,
+                      -0.012964929934241809,
+                      -0.027426050626672804
+                    ],
+                    "signedDistanceMetres": 0.0007419102503547492
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.02528255304787308,
+                      -0.012964929934241809,
+                      -0.027687482914188877
+                    ],
+                    "signedDistanceMetres": 0.000488881064910629
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.02528255304787308,
+                      -0.012964929934241809,
+                      -0.02794891520170495
+                    ],
+                    "signedDistanceMetres": 0.00023570251158844258
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.024670760903973132,
+                      -0.012964929934241809,
+                      -0.02794891520170495
+                    ],
+                    "signedDistanceMetres": 0.00038611596480109256
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.024058968760073185,
+                      -0.012964929934241809,
+                      -0.02794891520170495
+                    ],
+                    "signedDistanceMetres": 0.0005365294180137425
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.023447176616173238,
+                      -0.012964929934241809,
+                      -0.02794891520170495
+                    ],
+                    "signedDistanceMetres": 0.0006869428712263925
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.02283538447227329,
+                      -0.012964929934241809,
+                      -0.02794891520170495
+                    ],
+                    "signedDistanceMetres": 0.0008373563244390425
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.022223592328373343,
+                      -0.012964929934241809,
+                      -0.02794891520170495
+                    ],
+                    "signedDistanceMetres": 0.0009876204097736263
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.021611800184473395,
+                      -0.012964929934241809,
+                      -0.02794891520170495
+                    ],
+                    "signedDistanceMetres": 0.0011380338629862763
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.021000008040573448,
+                      -0.012964929934241809,
+                      -0.02794891520170495
+                    ],
+                    "signedDistanceMetres": 0.0012884473161989263
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.0203882158966735,
+                      -0.012964929934241809,
+                      -0.02794891520170495
+                    ],
+                    "signedDistanceMetres": 0.0014388607694115763
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.019776423752773553,
+                      -0.012964929934241809,
+                      -0.02794891520170495
+                    ],
+                    "signedDistanceMetres": 0.0015892742226242262
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.019164631608873606,
+                      -0.012964929934241809,
+                      -0.02794891520170495
+                    ],
+                    "signedDistanceMetres": 0.001752383945472502
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.01855283946497366,
+                      -0.012964929934241809,
+                      -0.02794891520170495
+                    ],
+                    "signedDistanceMetres": 0.001917136714979506
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.01794104732107371,
+                      -0.012964929934241809,
+                      -0.02794891520170495
+                    ],
+                    "signedDistanceMetres": 0.00208188948448651
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.017329255177173764,
+                      -0.012964929934241809,
+                      -0.02794891520170495
+                    ],
+                    "signedDistanceMetres": 0.002246642253993514
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.016717463033273816,
+                      -0.012964929934241809,
+                      -0.02794891520170495
+                    ],
+                    "signedDistanceMetres": 0.0024112456556224515
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.01610567088937387,
+                      -0.012964929934241809,
+                      -0.02794891520170495
+                    ],
+                    "signedDistanceMetres": 0.0025686793991042123
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.015493878745473921,
+                      -0.012964929934241809,
+                      -0.02794891520170495
+                    ],
+                    "signedDistanceMetres": 0.0027170017020239356
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.014882086601573974,
+                      -0.012964929934241809,
+                      -0.02794891520170495
+                    ],
+                    "signedDistanceMetres": 0.002842022615965334
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.014270294457674026,
+                      -0.012964929934241809,
+                      -0.02794891520170495
+                    ],
+                    "signedDistanceMetres": 0.002967043529906732
+                  }
+                ]
+              },
+              {
+                "anchorMm": [
+                  -37.88888888888889,
+                  -13.296296296296296,
+                  -23.11111111111111
+                ],
+                "signedDistanceMm": 2.678016685848661,
+                "reached": true,
+                "route": [
+                  {
+                    "xYZMetres": [
+                      -0.02528255304787308,
+                      -0.012964929934241809,
+                      -0.025073160039028153
+                    ],
+                    "signedDistanceMetres": 0.0028842937254580647
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.02528255304787308,
+                      -0.012964929934241809,
+                      -0.02481172775151208
+                    ],
+                    "signedDistanceMetres": 0.002637388623014658
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.02528255304787308,
+                      -0.012964929934241809,
+                      -0.024550295463996008
+                    ],
+                    "signedDistanceMetres": 0.0023807746084969494
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.02528255304787308,
+                      -0.012964929934241809,
+                      -0.024288863176479936
+                    ],
+                    "signedDistanceMetres": 0.0021241605939792407
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.02528255304787308,
+                      -0.012964929934241809,
+                      -0.024027430888963863
+                    ],
+                    "signedDistanceMetres": 0.001867546579461532
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.02528255304787308,
+                      -0.012964929934241809,
+                      -0.02376599860144779
+                    ],
+                    "signedDistanceMetres": 0.0016110819328218895
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.02528255304787308,
+                      -0.012964929934241809,
+                      -0.02350456631393172
+                    ],
+                    "signedDistanceMetres": 0.0013544679183041808
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.02528255304787308,
+                      -0.012964929934241809,
+                      -0.023243134026415646
+                    ],
+                    "signedDistanceMetres": 0.001097853903786472
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.02528255304787308,
+                      -0.012964929934241809,
+                      -0.022981701738899574
+                    ],
+                    "signedDistanceMetres": 0.0008412398892687634
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.025894345191773027,
+                      -0.012964929934241809,
+                      -0.022981701738899574
+                    ],
+                    "signedDistanceMetres": 0.00095535694811133
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.026506137335672975,
+                      -0.012964929934241809,
+                      -0.022981701738899574
+                    ],
+                    "signedDistanceMetres": 0.0010693246390758304
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.027117929479572922,
+                      -0.012964929934241809,
+                      -0.022981701738899574
+                    ],
+                    "signedDistanceMetres": 0.0011832923300403309
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.02772972162347287,
+                      -0.012964929934241809,
+                      -0.022981701738899574
+                    ],
+                    "signedDistanceMetres": 0.0012974093888828975
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.028341513767372817,
+                      -0.012964929934241809,
+                      -0.022981701738899574
+                    ],
+                    "signedDistanceMetres": 0.001411377079847398
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.028953305911272764,
+                      -0.012964929934241809,
+                      -0.022981701738899574
+                    ],
+                    "signedDistanceMetres": 0.0015253447708118983
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.02956509805517271,
+                      -0.012964929934241809,
+                      -0.022981701738899574
+                    ],
+                    "signedDistanceMetres": 0.0016393124617763988
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.03017689019907266,
+                      -0.012964929934241809,
+                      -0.022981701738899574
+                    ],
+                    "signedDistanceMetres": 0.0017532801527408992
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.030788682342972606,
+                      -0.012964929934241809,
+                      -0.022981701738899574
+                    ],
+                    "signedDistanceMetres": 0.0018673972115834658
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.031400474486872554,
+                      -0.012964929934241809,
+                      -0.022981701738899574
+                    ],
+                    "signedDistanceMetres": 0.0019396912645675002
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.0320122666307725,
+                      -0.012964929934241809,
+                      -0.022981701738899574
+                    ],
+                    "signedDistanceMetres": 0.002010790374527005
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.03262405877467245,
+                      -0.012964929934241809,
+                      -0.022981701738899574
+                    ],
+                    "signedDistanceMetres": 0.0020792008626813185
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.033235850918572396,
+                      -0.012964929934241809,
+                      -0.022981701738899574
+                    ],
+                    "signedDistanceMetres": 0.002138051806639396
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.03384764306247234,
+                      -0.012964929934241809,
+                      -0.022981701738899574
+                    ],
+                    "signedDistanceMetres": 0.0021969027505974736
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.03445943520637229,
+                      -0.012964929934241809,
+                      -0.022981701738899574
+                    ],
+                    "signedDistanceMetres": 0.002255753694555551
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.03507122735027224,
+                      -0.012964929934241809,
+                      -0.022981701738899574
+                    ],
+                    "signedDistanceMetres": 0.0023146046385136287
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.035683019494172186,
+                      -0.012964929934241809,
+                      -0.022981701738899574
+                    ],
+                    "signedDistanceMetres": 0.0023650909813
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.03629481163807213,
+                      -0.012964929934241809,
+                      -0.022981701738899574
+                    ],
+                    "signedDistanceMetres": 0.00240347852596301
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.03690660378197208,
+                      -0.012964929934241809,
+                      -0.022981701738899574
+                    ],
+                    "signedDistanceMetres": 0.0024384306094304975
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.03751839592587203,
+                      -0.013170997583074495,
+                      -0.022981701738899574
+                    ],
+                    "signedDistanceMetres": 0.0026048264255962295
+                  },
+                  {
+                    "xYZMetres": [
+                      -0.038130188069771975,
+                      -0.013377065231907181,
+                      -0.022981701738899574
+                    ],
+                    "signedDistanceMetres": 0.002678016685848661
+                  }
+                ]
+              }
+            ],
+            "negativeTissueWitness": {
+              "coordinateMm": [
+                -25.531191783559507,
+                -10.049751454161605,
+                -27.38951025395297
+              ],
+              "signedDistanceMm": -0.6631933786138688
+            }
+          },
+          "registeredGeometry": {
+            "physicalFullSource": {
+              "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-f/geometry-offset/export/anatomy.10d",
+              "sha256": "caba64a2d2475e7336be03d21aa8286a4310b3c98b0cb2e744b4057009c7fbef",
+              "bytes": 367744
+            },
+            "nativeLocalSource": {
+              "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/renal-pick-refine/export/renal-pick.10d",
+              "sha256": "48c699d6e3ab677e3881b0f1e2b7fe982bee2c32af2a522e8cf669a97e481cbf",
+              "bytes": 1397888
+            },
+            "exactCoordinateMap": "identity in metre anatomical frame",
+            "verifiedOriginalInteriorRingVertices": 252,
+            "maximumNativeVertexDepartureM": 6.019508083114353e-06,
+            "cropExtentM": {
+              "min": [
+                -0.04942499227835958,
+                -0.01782583896430598,
+                -0.03492907212643939
+              ],
+              "max": [
+                8.346798878391005e-05,
+                -0.006455480312068637,
+                -0.018354437533446486
+              ]
+            },
+            "scope": "Checked all retained original section-ring vertices on both walls. Only the terminal strip and teaching closure caps are cropped."
+          },
+          "role": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2:r3#visceral-renal-iliac-bifurcation-arterial-lumen",
+          "boundaryComparison": {
+            "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+            "license": "CC BY-NC-ND 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/renal-pick-refine/export/renal-pick.sdfb",
+              "sha256": "89604a742b14cf0962e14e494692b1e37da0e83a0819fc308c42876163853913",
+              "bytes": 1382464
+            },
+            "leaf": {
+              "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/renal-pick-refine/export/renal-pick.10d",
+              "sha256": "48c699d6e3ab677e3881b0f1e2b7fe982bee2c32af2a522e8cf669a97e481cbf",
+              "bytes": 1397888
+            },
+            "descriptor": {
+              "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/renal-pick-refine/export/sections/axial-right-renal-artery-y13mm.json",
+              "sha256": "638ccd4a4dc3d6b2acdc6d302300deded03dd72724365b6346152345f0fdddf6",
+              "bytes": 1390
+            },
+            "planeABCD": [
+              0.0,
+              1.0,
+              0.0,
+              0.013
+            ],
+            "wallTriangles": 9446,
+            "rawLumenTriangles": 13348,
+            "trianglesWithAllVerticesInRealLumen": 12683,
+            "excludedBoundaryTriangles": 665,
+            "closedNativeComponents": [
+              {
+                "nativeTriangles": 13348,
+                "centroidInsideRealFluid": 13345
+              }
+            ],
+            "offTargetComponents": 0,
+            "exactNativeAreasMm2": [
+              252.31093582765
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "planeReviews": {
+    "coronal-full-aorto-iliac-tree": {
+      "member": "outputs/history/unscored-exact-primary/coronal-full-aorto-iliac-tree.json",
+      "planeABCD": [
+        0,
+        0,
+        1,
+        0.03
+      ],
+      "sourceSha256": "d3254eae628b9f1785f2623954ed3e077336617ee8576664d14976212781bf5f",
+      "archivedDescriptor": {
+        "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-exact-primary-controls/export/coronal-full-aorto-iliac-tree.json",
+        "sha256": "c9925b6d974238a18ae40e65c09ad5fc0df94178f7b7ea3ebb4ffb9d482b9ba3",
+        "bytes": 1015
+      },
+      "activeTissueMember": "outputs/controls/coronal-full-aorto-iliac-tree.10d",
+      "wholeTissueControl": {
+        "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-f/geometry-offset/export/controls/coronal-full-aorto-iliac-tree.10d",
+        "sha256": "42921caa8a38a83c55d1cb2cfdff3b0c59924013a4c243e2e3c566d9c9eede89",
+        "bytes": 143808
+      },
+      "reason": "The archived whole-field descriptor retains the exact roster plane. The visitor action opens its native tissue-only clip. Local cuts expose the registered arterial region without giving the mixed whole-field section a region-specific label."
+    },
+    "sagittal-thoracoabdominal-visceral-branches": {
+      "member": "outputs/history/unscored-exact-primary/sagittal-thoracoabdominal-visceral-branches.json",
+      "planeABCD": [
+        1,
+        0,
+        0,
+        -0.016
+      ],
+      "sourceSha256": "d3254eae628b9f1785f2623954ed3e077336617ee8576664d14976212781bf5f",
+      "archivedDescriptor": {
+        "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-exact-primary-controls/export/sagittal-thoracoabdominal-visceral-branches.json",
+        "sha256": "cc88eb39d58bddbe0c4d5f3c12eeca68d20ea80c519f0cdf0782a4eaa53bee2a",
+        "bytes": 1018
+      },
+      "activeTissueMember": "outputs/controls/sagittal-thoracoabdominal-visceral-branches.10d",
+      "wholeTissueControl": {
+        "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-f/geometry-offset/export/controls/sagittal-thoracoabdominal-visceral-branches.10d",
+        "sha256": "cd74ca3b9e9f32dd1f974f6de2f3f7c0893a97d5babb6103e9f16843cf327dfc",
+        "bytes": 208448
+      },
+      "reason": "The archived whole-field descriptor retains the exact roster plane. The visitor action opens its native tissue-only clip. Local cuts expose the registered arterial region without giving the mixed whole-field section a region-specific label."
+    },
+    "axial-renal-aortic-ostia": {
+      "member": "outputs/history/unscored-exact-primary/axial-renal-aortic-ostia.json",
+      "planeABCD": [
+        0,
+        1,
+        0,
+        0.013
+      ],
+      "sourceSha256": "d3254eae628b9f1785f2623954ed3e077336617ee8576664d14976212781bf5f",
+      "archivedDescriptor": {
+        "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-exact-primary-controls/export/axial-renal-aortic-ostia.json",
+        "sha256": "610dbfbc77fe167b2991f9c5494849006cf41302965257d3aa764643fe88c5bf",
+        "bytes": 1014
+      },
+      "activeTissueMember": "outputs/controls/axial-renal-aortic-ostia.10d",
+      "wholeTissueControl": {
+        "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-f/geometry-offset/export/controls/axial-renal-aortic-ostia.10d",
+        "sha256": "41856f72391a4f37d0dab369ce410fb52cfde295d750b8dac20c83e2dad1962d",
+        "bytes": 150080
+      },
+      "reason": "The archived whole-field descriptor retains the exact roster plane. The visitor action opens its native tissue-only clip. Local cuts expose the registered arterial region without giving the mixed whole-field section a region-specific label."
+    }
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/arteries.py",
+      "sha256": "f1d7758622c89d4c057cba289c495c05f5c015d6eef1a6003d026b0bd1dc9729",
+      "bytes": 16082
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/author.py",
+      "sha256": "285272bc4c31caa900f52266c5d47f51b6dc5c8a263315e489abd15bd6153d56",
+      "bytes": 9933
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.compile.log",
+      "sha256": "01d9ae04246687ccd485d0c51b3e89479eeb7c1100e35523db10e5fc1772ecbd",
+      "bytes": 1182
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.hmc",
+      "sha256": "393d1b4be7bdcb85dc0527b0e23fdd332082029acf66812949094bab4e3eec2d",
+      "bytes": 28709607
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.html",
+      "sha256": "19b2de7f58dcbaabfd391e5dc9b4f587068aa207556063be87ad2a3b6783e39a",
+      "bytes": 19451783
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.q42",
+      "sha256": "d98a863d461fc50707b077b7334df1ba427d74e947b063145831460e2476ca9d",
+      "bytes": 8362
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/canonical-pack.vibe",
+      "sha256": "674cf50bd6a5c440c774a7a229c4fb56fc62330caa4f636735f565becda2c785",
+      "bytes": 5014
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/element.compile.log",
+      "sha256": "8b1e92024897b6184d4920a27e3671dce0e60666b3de4066fdc6c262f2504a85",
+      "bytes": 828
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/element.n3",
+      "sha256": "1091c49b3d2f9450ea1d8528f6018fb55a433c6610ceebd5b2c5e96e2fa7671d",
+      "bytes": 48166
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/element.q42",
+      "sha256": "0cbbe086184227484e0d0ba809d63ef8df8e4fe59ded61510831c0501145ba12",
+      "bytes": 8362
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/element.shacl.ttl",
+      "sha256": "6cdeb03e92eee50cf94ac65f9f726f779e4d1e778178bb0fd53ff7467aee28db",
+      "bytes": 772
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/element.shex",
+      "sha256": "07dbe6b67470ca9fa0e0f36fd467eccda89d69e58976f4db4bf86b64b8a055fd",
+      "bytes": 381
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.10d",
+      "sha256": "d3254eae628b9f1785f2623954ed3e077336617ee8576664d14976212781bf5f",
+      "bytes": 728640
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.q42",
+      "sha256": "d98a863d461fc50707b077b7334df1ba427d74e947b063145831460e2476ca9d",
+      "bytes": 8362
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.sdfb",
+      "sha256": "bab6987f39d5be79c1b781ad33be88009e8c7cdf37d28bcd5cea0ebf6295bbe0",
+      "bytes": 347968
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/anatomy/anatomy.10d",
+      "sha256": "caba64a2d2475e7336be03d21aa8286a4310b3c98b0cb2e744b4057009c7fbef",
+      "bytes": 367744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/anatomy/systemic-arterial-exterior.10d",
+      "sha256": "3427e1d9c7c1f2a60b80a52c349ea18841f42c48ab73e9aa3ae0253b015e785f",
+      "bytes": 191168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/anatomy/systemic-arterial-lumen-boundary.10d",
+      "sha256": "5752224880d12d44b3bbf05f7dae6a321c2b574308eecbfc5027dca683ca5253",
+      "bytes": 189824
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/controls/axial-renal-aortic-ostia.10d",
+      "sha256": "41856f72391a4f37d0dab369ce410fb52cfde295d750b8dac20c83e2dad1962d",
+      "bytes": 150080
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/controls/coronal-full-aorto-iliac-tree.10d",
+      "sha256": "42921caa8a38a83c55d1cb2cfdff3b0c59924013a4c243e2e3c566d9c9eede89",
+      "bytes": 143808
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/controls/sagittal-thoracoabdominal-visceral-branches.10d",
+      "sha256": "cd74ca3b9e9f32dd1f974f6de2f3f7c0893a97d5babb6103e9f16843cf327dfc",
+      "bytes": 208448
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/element.n3",
+      "sha256": "1091c49b3d2f9450ea1d8528f6018fb55a433c6610ceebd5b2c5e96e2fa7671d",
+      "bytes": 48166
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/element.q42",
+      "sha256": "0cbbe086184227484e0d0ba809d63ef8df8e4fe59ded61510831c0501145ba12",
+      "bytes": 8362
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/element.shacl.ttl",
+      "sha256": "6cdeb03e92eee50cf94ac65f9f726f779e4d1e778178bb0fd53ff7467aee28db",
+      "bytes": 772
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/element.shex",
+      "sha256": "07dbe6b67470ca9fa0e0f36fd467eccda89d69e58976f4db4bf86b64b8a055fd",
+      "bytes": 381
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/history/unscored-exact-primary/axial-renal-aortic-ostia.json",
+      "sha256": "610dbfbc77fe167b2991f9c5494849006cf41302965257d3aa764643fe88c5bf",
+      "bytes": 1014
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/history/unscored-exact-primary/coronal-full-aorto-iliac-tree.json",
+      "sha256": "c9925b6d974238a18ae40e65c09ad5fc0df94178f7b7ea3ebb4ffb9d482b9ba3",
+      "bytes": 1015
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/history/unscored-exact-primary/sagittal-thoracoabdominal-visceral-branches.json",
+      "sha256": "cc88eb39d58bddbe0c4d5f3c12eeca68d20ea80c519f0cdf0782a4eaa53bee2a",
+      "bytes": 1018
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/history/unscored-iliac/axial-left-common-iliac-y145mm.json",
+      "sha256": "3fe11abc091d32f3e280ae5d1f48e37a45ddac7b7d2d706434abd8b0515fe8dd",
+      "bytes": 1389
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/history/unscored-iliac/diagnostic.json",
+      "sha256": "2f043af0b790fc49430f34bf9f88420da91a54c5f91c06414d650361c37e95b1",
+      "bytes": 3075
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/history/unscored-iliac/iliac-pick.10d",
+      "sha256": "79b80343ef6de8751c8be9a138931a1eefa2b879a3498f885d937198a897470f",
+      "bytes": 1064384
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/history/unscored-iliac/iliac-pick.sdfb",
+      "sha256": "8e3cf3da2fccc1cf9bc3c07403063d031d9b33127b8e237970e901d01c2f40fd",
+      "bytes": 1047232
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/history/unscored-iliac/source.vibe",
+      "sha256": "06c3dc4011a86ad1592f88bac318eed95a555fcfe973cdace1a591f9cf230984",
+      "bytes": 33480
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/manifest.q42.yaml",
+      "sha256": "965ce020c23e083850aa205f6d725140719e59887a433aa499aaffd34691a247",
+      "bytes": 1562
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/motion/descending-aortic-pulse-inferior.10d",
+      "sha256": "89e667a6fb8db4e868aa41ac32680ec4f6c93c5d4b81c4269c037db3d6484727",
+      "bytes": 59072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/motion/descending-aortic-pulse-middle.10d",
+      "sha256": "781a23a39b7f3305efb7c22a3d6f05d7767c3f4e75fb70dda3f82bdf1b30e65e",
+      "bytes": 59072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/motion/descending-aortic-pulse-rest.10d",
+      "sha256": "ed7fa1b4ea4e047d2bf7ae7688d4b89e878f6ea0088d7b5b801446745b4c3c89",
+      "bytes": 59072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/motion/descending-aortic-pulse-superior.10d",
+      "sha256": "50a2299069e6adbb2cef5a2b30f3162cd7a10b3d0e80f9595723e3c8be29fe8b",
+      "bytes": 58816
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/motion/pulse-motion-proof.json",
+      "sha256": "2d215e7a836f7477a81c8c515e8c4a53d9aca7063102f628226cff983d89ce75",
+      "bytes": 2582
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/native-arterial-topology.json",
+      "sha256": "97720a7c57dd5a335d52bb826efee1a01e68125c8df0b89bccfb094f8cfa378b",
+      "bytes": 13232
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/native-regional-cut-proof.json",
+      "sha256": "76cce49c477746aab4ffb9c481172db9998855fc96c199b44466295cd7b3bce0",
+      "bytes": 58189
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/native-signed-ostial-routes.json",
+      "sha256": "9e3c17b7ceb2ef62c8d9c7eb879c3fea8b82ffd358c9d63a30bc85a576369fee",
+      "bytes": 128281
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/native-vault-readback.json",
+      "sha256": "28f3fd20795203f6d6dc2844acf94e4f24156a280756e7c7792cdbe3f1c40bd1",
+      "bytes": 44363
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/regions/aortic-pick.10d",
+      "sha256": "b8a441516289738bb432cc6654fd457ffed4bd4ae76b8c8936bb2dfc4bdd9c28",
+      "bytes": 258112
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/regions/aortic-pick.sdfb",
+      "sha256": "35484740931349e21a3956a0ce647461e9a41605f5df7bd18470f8a04dd3ca30",
+      "bytes": 233920
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/regions/great-carotid-pick.10d",
+      "sha256": "089410a1dcba741f7eebf76f00bc2429403c814319f591fa4fb59d22c451604a",
+      "bytes": 2006528
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/regions/great-carotid-pick.sdfb",
+      "sha256": "88f1127f444ac088f9d355aded4515f7cf8bef8b293ad2908da4864c8bb9c05e",
+      "bytes": 1979200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/regions/renal-pick.10d",
+      "sha256": "48c699d6e3ab677e3881b0f1e2b7fe982bee2c32af2a522e8cf669a97e481cbf",
+      "bytes": 1397888
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/regions/renal-pick.sdfb",
+      "sha256": "89604a742b14cf0962e14e494692b1e37da0e83a0819fc308c42876163853913",
+      "bytes": 1382464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/rights/authorship.n3",
+      "sha256": "f80c034c9ea61b52c308c15f0310c3986d8d9c2a8e94c8e3a7898387660b424f",
+      "bytes": 775
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/sections/axial-descending-aorta-y60mm.json",
+      "sha256": "db89d039f37d324e3628ba48551fe86c8b49b5c7c2e6a135da7aa0d3da67bb52",
+      "bytes": 1386
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/sections/axial-left-common-carotid-y395mm.json",
+      "sha256": "8d1be0793584a16273ee337e03a3fe61d187010b473889d1411d09f478de766d",
+      "bytes": 1408
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/sections/axial-right-renal-artery-y13mm.json",
+      "sha256": "638ccd4a4dc3d6b2acdc6d302300deded03dd72724365b6346152345f0fdddf6",
+      "bytes": 1390
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/source/aortic-pick.vibe",
+      "sha256": "92e53d5895389f349fc2082f4bf61ac26a3d1205b42c00b04fc7f9e8515e0b9f",
+      "bytes": 49442
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/source/arteries.py",
+      "sha256": "f1d7758622c89d4c057cba289c495c05f5c015d6eef1a6003d026b0bd1dc9729",
+      "bytes": 16082
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/source/author.py",
+      "sha256": "285272bc4c31caa900f52266c5d47f51b6dc5c8a263315e489abd15bd6153d56",
+      "bytes": 9933
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/source/crossings.py",
+      "sha256": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc",
+      "bytes": 5143
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/source/exact_controls.py",
+      "sha256": "e4df4bdfc39e74996aea5fd8df9e4c5646ffdd3b4a6605036d8f6ebc096e9b1d",
+      "bytes": 1320
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/source/great-carotid-pick.vibe",
+      "sha256": "28abb64419ad6eaa94a036adac9a2d5ab79ed2b00cc72d683b37f7501ac4f466",
+      "bytes": 33455
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/source/native-whole-field.vibe",
+      "sha256": "5166722f3842998967439b9be0029a168d0d58248bd5012e7c0b3f20f37dd5d3",
+      "bytes": 1152968
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/source/native_pipeline.py",
+      "sha256": "ecba4cfdb43a3b7478eaecd3c8e32dc94d1c581efd6b5fc635aa9305652f9772",
+      "bytes": 17051
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/source/physical.py",
+      "sha256": "86a357e1e7751907649ddf954d25fb4215cd9044f43885cfeed189a29076f22e",
+      "bytes": 10967
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/source/probe_native.py",
+      "sha256": "e19dcacab4c7da3c5b9ce7554d0c4a489aa04a349b795ad6d0d40a8504dcfa5e",
+      "bytes": 1377
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/source/pulse-inferior.vibe",
+      "sha256": "b6222575db6ea2dbbe9d3392010729e6e6a050b09ae15fce00bdf3466db7a49d",
+      "bytes": 122602
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/source/pulse-middle.vibe",
+      "sha256": "9ebdb9221eed7de256f4c1cdd43e3848d02e7c0c7fcd506f070f78b9e97ef26c",
+      "bytes": 122534
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/source/pulse-rest.vibe",
+      "sha256": "f6d953d6474ad19ee822c7d03f54da769ba737f1717781860939cca8f26c6760",
+      "bytes": 122559
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/source/pulse-superior.vibe",
+      "sha256": "512f99028e5d46c768f19afb82cacd75d863337ac7128849cab4983f9d4a68b4",
+      "bytes": 122572
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/source/pulse.py",
+      "sha256": "2131c0b3af1405ebf146b691845c71ccc7fa48ee15cc59ed8f34ee76840b78dc",
+      "bytes": 3574
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/source/release.py",
+      "sha256": "e8f40b6be9136e2d8f5ea444b00c5b03953daf05ffb948850a00b3ba232d13ea",
+      "bytes": 13159
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/source/renal-pick.vibe",
+      "sha256": "4aee55c8d614dab1d0a7496be594a88f324d185b033bbee1f7d457d12a10e1e2",
+      "bytes": 23987
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/source/renal_cap.py",
+      "sha256": "1d802843db27ec490b39993c51a8fcabf4cc7f74bda55567ef1d4f0317fda3a5",
+      "bytes": 6018
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/source/semantics.py",
+      "sha256": "bad74a87d14baf417af9262ea3eca3e80b18986ba2601eb61f3eb5695fbe15c3",
+      "bytes": 10922
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/source-register.json",
+      "sha256": "ef0ef0ed352eb97bdbd63f3f2df5b66ec9026c076597347701244172fd2758bd",
+      "bytes": 3696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/spatial-rules.n3",
+      "sha256": "674f118876ae42d3449a76a859c20a002baa1fe5cd70a357d37bd3ac439a65d0",
+      "bytes": 487
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/export/species.md",
+      "sha256": "eff4f446a1108108833ca337e86dc832c53e39c5a2c862872119b12ef6d2c82d",
+      "bytes": 987
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/iliac-native-alias-diagnostic.json",
+      "sha256": "2f043af0b790fc49430f34bf9f88420da91a54c5f91c06414d650361c37e95b1",
+      "bytes": 3075
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/manifest.q42.yaml",
+      "sha256": "965ce020c23e083850aa205f6d725140719e59887a433aa499aaffd34691a247",
+      "bytes": 1562
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/native-arterial-topology.json",
+      "sha256": "97720a7c57dd5a335d52bb826efee1a01e68125c8df0b89bccfb094f8cfa378b",
+      "bytes": 13232
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/native-model-validation.json",
+      "sha256": "ee736b9121cacd0599543bb8c1d0f6312bbff6970e2ae40c1ef58517ab2e128d",
+      "bytes": 3824
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/native-regional-cut-proof.json",
+      "sha256": "76cce49c477746aab4ffb9c481172db9998855fc96c199b44466295cd7b3bce0",
+      "bytes": 58189
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/native-signed-ostial-routes.json",
+      "sha256": "9e3c17b7ceb2ef62c8d9c7eb879c3fea8b82ffd358c9d63a30bc85a576369fee",
+      "bytes": 128281
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/native-vault-readback.json",
+      "sha256": "28f3fd20795203f6d6dc2844acf94e4f24156a280756e7c7792cdbe3f1c40bd1",
+      "bytes": 44363
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/native-verify.json",
+      "sha256": "4f4dde8996a3bcf089083a63c9edbfa3e1c651c5b4f85f954a7f5d46721201df",
+      "bytes": 6545
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/pack.log",
+      "sha256": "7e5a4731e6a721117211ee23ff3d91c62f078570cb24c85b3043fe6ff9aef763",
+      "bytes": 673
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/parameter-ledger.json",
+      "sha256": "b918050de72d99e9263164375b46d8e0a614f0da6225bdd5961ded382930c798",
+      "bytes": 4052
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/preview/front-view-assumed.png",
+      "sha256": "7edeff82b31c80a23017295efcc9ab1cc7af5c7e43c73e101a2ef8b2d1b6367d",
+      "bytes": 209570
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/preview/index.html",
+      "sha256": "e7b2dcd183c1454d7aa7ee1f1704a925844d15283999b657fd927f95de3be7ba",
+      "bytes": 856712
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/preview/review-receipt.json",
+      "sha256": "8df93db0925315d06d660a209d7a2fc2c7160d8df58411c84c1afa854281251b",
+      "bytes": 4061
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/preview/side-view-assumed.png",
+      "sha256": "2ccd0264d29401ff64bf55ba695887477adabcbbdaaf1d8bb0472dc35429c1e2",
+      "bytes": 190881
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "3a510f6872b9d85474f5eb9fa65aed0f920a67a274ea41d1a346fceda69ec957",
+      "bytes": 224653
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/preview.log",
+      "sha256": "d6d2db531d6bea73f3e7747ffa1d04788285d78990e93264d14246b32caec342",
+      "bytes": 126
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/rights/authorship.n3",
+      "sha256": "f80c034c9ea61b52c308c15f0310c3986d8d9c2a8e94c8e3a7898387660b424f",
+      "bytes": 775
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/source-register.json",
+      "sha256": "ef0ef0ed352eb97bdbd63f3f2df5b66ec9026c076597347701244172fd2758bd",
+      "bytes": 3696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/spatial-rules.n3",
+      "sha256": "674f118876ae42d3449a76a859c20a002baa1fe5cd70a357d37bd3ac439a65d0",
+      "bytes": 487
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/species.md",
+      "sha256": "eff4f446a1108108833ca337e86dc832c53e39c5a2c862872119b12ef6d2c82d",
+      "bytes": 987
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/strict/adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.hmc",
+      "sha256": "393d1b4be7bdcb85dc0527b0e23fdd332082029acf66812949094bab4e3eec2d",
+      "bytes": 28709607
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/strict-members.json",
+      "sha256": "446579db11890dbf9c4323e8a54fdcdef64051339d60ae10808f71b6dd64aad0",
+      "bytes": 11111
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/strict.log",
+      "sha256": "7c0fa2032b1c3062b1042413dfe7323bcfcd99a0818e28382f4fcf311f94936d",
+      "bytes": 462
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/canonical/target-review-inputs.json",
+      "sha256": "fcf544a813e57f029ec36a7d6baf6261d444818013de8760bd18da42e788855e",
+      "bytes": 79378
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/crossings.py",
+      "sha256": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc",
+      "bytes": 5143
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/exact_controls.py",
+      "sha256": "e4df4bdfc39e74996aea5fd8df9e4c5646ffdd3b4a6605036d8f6ebc096e9b1d",
+      "bytes": 1320
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-exact-primary-controls/export/axial-renal-aortic-ostia.json",
+      "sha256": "610dbfbc77fe167b2991f9c5494849006cf41302965257d3aa764643fe88c5bf",
+      "bytes": 1014
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-exact-primary-controls/export/coronal-full-aorto-iliac-tree.json",
+      "sha256": "c9925b6d974238a18ae40e65c09ad5fc0df94178f7b7ea3ebb4ffb9d482b9ba3",
+      "bytes": 1015
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-exact-primary-controls/export/sagittal-thoracoabdominal-visceral-branches.json",
+      "sha256": "cc88eb39d58bddbe0c4d5f3c12eeca68d20ea80c519f0cdf0782a4eaa53bee2a",
+      "bytes": 1018
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-f/geometry-offset/export/anatomy.10d",
+      "sha256": "caba64a2d2475e7336be03d21aa8286a4310b3c98b0cb2e744b4057009c7fbef",
+      "bytes": 367744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-f/geometry-offset/export/controls/axial-renal-aortic-ostia.10d",
+      "sha256": "41856f72391a4f37d0dab369ce410fb52cfde295d750b8dac20c83e2dad1962d",
+      "bytes": 150080
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-f/geometry-offset/export/controls/coronal-full-aorto-iliac-tree.10d",
+      "sha256": "42921caa8a38a83c55d1cb2cfdff3b0c59924013a4c243e2e3c566d9c9eede89",
+      "bytes": 143808
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-f/geometry-offset/export/controls/sagittal-thoracoabdominal-visceral-branches.10d",
+      "sha256": "cd74ca3b9e9f32dd1f974f6de2f3f7c0893a97d5babb6103e9f16843cf327dfc",
+      "bytes": 208448
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-f/geometry-offset/export/systemic-arterial-exterior.10d",
+      "sha256": "3427e1d9c7c1f2a60b80a52c349ea18841f42c48ab73e9aa3ae0253b015e785f",
+      "bytes": 191168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-f/geometry-offset/export/systemic-arterial-lumen-boundary.10d",
+      "sha256": "5752224880d12d44b3bbf05f7dae6a321c2b574308eecbfc5027dca683ca5253",
+      "bytes": 189824
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-f/primary-offset/export/adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.10d",
+      "sha256": "d3254eae628b9f1785f2623954ed3e077336617ee8576664d14976212781bf5f",
+      "bytes": 728640
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-f/primary-offset/export/adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.sdfb",
+      "sha256": "bab6987f39d5be79c1b781ad33be88009e8c7cdf37d28bcd5cea0ebf6295bbe0",
+      "bytes": 347968
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-f/primary-offset/source.vibe",
+      "sha256": "5166722f3842998967439b9be0029a168d0d58248bd5012e7c0b3f20f37dd5d3",
+      "bytes": 1152968
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-a/aortic-pick/export/aortic-pick.10d",
+      "sha256": "b8a441516289738bb432cc6654fd457ffed4bd4ae76b8c8936bb2dfc4bdd9c28",
+      "bytes": 258112
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-a/aortic-pick/export/aortic-pick.sdfb",
+      "sha256": "35484740931349e21a3956a0ce647461e9a41605f5df7bd18470f8a04dd3ca30",
+      "bytes": 233920
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-a/aortic-pick/export/sections/axial-descending-aorta-y60mm.json",
+      "sha256": "db89d039f37d324e3628ba48551fe86c8b49b5c7c2e6a135da7aa0d3da67bb52",
+      "bytes": 1386
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-a/aortic-pick/source.vibe",
+      "sha256": "92e53d5895389f349fc2082f4bf61ac26a3d1205b42c00b04fc7f9e8515e0b9f",
+      "bytes": 49442
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/great-carotid-pick-refine/export/great-carotid-pick.10d",
+      "sha256": "089410a1dcba741f7eebf76f00bc2429403c814319f591fa4fb59d22c451604a",
+      "bytes": 2006528
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/great-carotid-pick-refine/export/great-carotid-pick.sdfb",
+      "sha256": "88f1127f444ac088f9d355aded4515f7cf8bef8b293ad2908da4864c8bb9c05e",
+      "bytes": 1979200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/great-carotid-pick-refine/export/sections/axial-left-common-carotid-y395mm.json",
+      "sha256": "8d1be0793584a16273ee337e03a3fe61d187010b473889d1411d09f478de766d",
+      "bytes": 1408
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/great-carotid-pick-refine/source.vibe",
+      "sha256": "28abb64419ad6eaa94a036adac9a2d5ab79ed2b00cc72d683b37f7501ac4f466",
+      "bytes": 33455
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/iliac-pick-refine/export/iliac-pick.10d",
+      "sha256": "79b80343ef6de8751c8be9a138931a1eefa2b879a3498f885d937198a897470f",
+      "bytes": 1064384
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/iliac-pick-refine/export/iliac-pick.sdfb",
+      "sha256": "8e3cf3da2fccc1cf9bc3c07403063d031d9b33127b8e237970e901d01c2f40fd",
+      "bytes": 1047232
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/iliac-pick-refine/export/sections/axial-left-common-iliac-y145mm.json",
+      "sha256": "3fe11abc091d32f3e280ae5d1f48e37a45ddac7b7d2d706434abd8b0515fe8dd",
+      "bytes": 1389
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/iliac-pick-refine/source.vibe",
+      "sha256": "06c3dc4011a86ad1592f88bac318eed95a555fcfe973cdace1a591f9cf230984",
+      "bytes": 33480
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/renal-pick-refine/export/renal-pick.10d",
+      "sha256": "48c699d6e3ab677e3881b0f1e2b7fe982bee2c32af2a522e8cf669a97e481cbf",
+      "bytes": 1397888
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/renal-pick-refine/export/renal-pick.sdfb",
+      "sha256": "89604a742b14cf0962e14e494692b1e37da0e83a0819fc308c42876163853913",
+      "bytes": 1382464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/renal-pick-refine/export/sections/axial-right-renal-artery-y13mm.json",
+      "sha256": "638ccd4a4dc3d6b2acdc6d302300deded03dd72724365b6346152345f0fdddf6",
+      "bytes": 1390
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-local-b/renal-pick-refine/source.vibe",
+      "sha256": "4aee55c8d614dab1d0a7496be594a88f324d185b033bbee1f7d457d12a10e1e2",
+      "bytes": 23987
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-motion/inferior/export/descending-aortic-pulse-inferior.10d",
+      "sha256": "89e667a6fb8db4e868aa41ac32680ec4f6c93c5d4b81c4269c037db3d6484727",
+      "bytes": 59072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-motion/inferior/source.vibe",
+      "sha256": "b6222575db6ea2dbbe9d3392010729e6e6a050b09ae15fce00bdf3466db7a49d",
+      "bytes": 122602
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-motion/middle/export/descending-aortic-pulse-middle.10d",
+      "sha256": "781a23a39b7f3305efb7c22a3d6f05d7767c3f4e75fb70dda3f82bdf1b30e65e",
+      "bytes": 59072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-motion/middle/source.vibe",
+      "sha256": "9ebdb9221eed7de256f4c1cdd43e3848d02e7c0c7fcd506f070f78b9e97ef26c",
+      "bytes": 122534
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-motion/rest/export/descending-aortic-pulse-rest.10d",
+      "sha256": "ed7fa1b4ea4e047d2bf7ae7688d4b89e878f6ea0088d7b5b801446745b4c3c89",
+      "bytes": 59072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-motion/rest/source.vibe",
+      "sha256": "f6d953d6474ad19ee822c7d03f54da769ba737f1717781860939cca8f26c6760",
+      "bytes": 122559
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-motion/superior/export/descending-aortic-pulse-superior.10d",
+      "sha256": "50a2299069e6adbb2cef5a2b30f3162cd7a10b3d0e80f9595723e3c8be29fe8b",
+      "bytes": 58816
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native-motion/superior/source.vibe",
+      "sha256": "512f99028e5d46c768f19afb82cacd75d863337ac7128849cab4983f9d4a68b4",
+      "bytes": 122572
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/native_pipeline.py",
+      "sha256": "ecba4cfdb43a3b7478eaecd3c8e32dc94d1c581efd6b5fc635aa9305652f9772",
+      "bytes": 17051
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/physical.py",
+      "sha256": "86a357e1e7751907649ddf954d25fb4215cd9044f43885cfeed189a29076f22e",
+      "bytes": 10967
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/probe_native.py",
+      "sha256": "e19dcacab4c7da3c5b9ce7554d0c4a489aa04a349b795ad6d0d40a8504dcfa5e",
+      "bytes": 1377
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/pulse-motion-proof.json",
+      "sha256": "2d215e7a836f7477a81c8c515e8c4a53d9aca7063102f628226cff983d89ce75",
+      "bytes": 2582
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/pulse.py",
+      "sha256": "2131c0b3af1405ebf146b691845c71ccc7fa48ee15cc59ed8f34ee76840b78dc",
+      "bytes": 3574
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/release.py",
+      "sha256": "e8f40b6be9136e2d8f5ea444b00c5b03953daf05ffb948850a00b3ba232d13ea",
+      "bytes": 13159
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/renal_cap.py",
+      "sha256": "1d802843db27ec490b39993c51a8fcabf4cc7f74bda55567ef1d4f0317fda3a5",
+      "bytes": 6018
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/selection.json",
+      "sha256": "1de741995c474d02672568f7476f35c7ffb1fecb80eacd305584427f9db9d6b5",
+      "bytes": 7249
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/card-systemic-arterial-tree-r3/semantics.py",
+      "sha256": "bad74a87d14baf417af9262ea3eca3e80b18986ba2601eb61f3eb5695fbe15c3",
+      "bytes": 10922
+    }
+  ]
+}

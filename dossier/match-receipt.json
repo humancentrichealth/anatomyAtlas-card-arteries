@@ -1,0 +1,1187 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3",
+  "handoff_bytes": 119683,
+  "handoff_sha256": "5f06856958ae2f1ffb769cb14bb7970d41d6f310b325a001e71dbf47b6ab9960",
+  "checked_at": "2026-11-30T01:58:29.786751+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\arteries.py",
+      "bytes": 16082,
+      "sha256": "f1d7758622c89d4c057cba289c495c05f5c015d6eef1a6003d026b0bd1dc9729",
+      "claimed": "f1d7758622c89d4c057cba289c495c05f5c015d6eef1a6003d026b0bd1dc9729"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\author.py",
+      "bytes": 9933,
+      "sha256": "285272bc4c31caa900f52266c5d47f51b6dc5c8a263315e489abd15bd6153d56",
+      "claimed": "285272bc4c31caa900f52266c5d47f51b6dc5c8a263315e489abd15bd6153d56"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.compile.log",
+      "bytes": 1182,
+      "sha256": "01d9ae04246687ccd485d0c51b3e89479eeb7c1100e35523db10e5fc1772ecbd",
+      "claimed": "01d9ae04246687ccd485d0c51b3e89479eeb7c1100e35523db10e5fc1772ecbd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.hmc",
+      "bytes": 28709607,
+      "sha256": "393d1b4be7bdcb85dc0527b0e23fdd332082029acf66812949094bab4e3eec2d",
+      "claimed": "393d1b4be7bdcb85dc0527b0e23fdd332082029acf66812949094bab4e3eec2d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.html",
+      "bytes": 19451783,
+      "sha256": "19b2de7f58dcbaabfd391e5dc9b4f587068aa207556063be87ad2a3b6783e39a",
+      "claimed": "19b2de7f58dcbaabfd391e5dc9b4f587068aa207556063be87ad2a3b6783e39a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.q42",
+      "bytes": 8362,
+      "sha256": "d98a863d461fc50707b077b7334df1ba427d74e947b063145831460e2476ca9d",
+      "claimed": "d98a863d461fc50707b077b7334df1ba427d74e947b063145831460e2476ca9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\canonical-pack.vibe",
+      "bytes": 5014,
+      "sha256": "674cf50bd6a5c440c774a7a229c4fb56fc62330caa4f636735f565becda2c785",
+      "claimed": "674cf50bd6a5c440c774a7a229c4fb56fc62330caa4f636735f565becda2c785"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\element.compile.log",
+      "bytes": 828,
+      "sha256": "8b1e92024897b6184d4920a27e3671dce0e60666b3de4066fdc6c262f2504a85",
+      "claimed": "8b1e92024897b6184d4920a27e3671dce0e60666b3de4066fdc6c262f2504a85"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\element.n3",
+      "bytes": 48166,
+      "sha256": "1091c49b3d2f9450ea1d8528f6018fb55a433c6610ceebd5b2c5e96e2fa7671d",
+      "claimed": "1091c49b3d2f9450ea1d8528f6018fb55a433c6610ceebd5b2c5e96e2fa7671d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\element.q42",
+      "bytes": 8362,
+      "sha256": "0cbbe086184227484e0d0ba809d63ef8df8e4fe59ded61510831c0501145ba12",
+      "claimed": "0cbbe086184227484e0d0ba809d63ef8df8e4fe59ded61510831c0501145ba12"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\element.shacl.ttl",
+      "bytes": 772,
+      "sha256": "6cdeb03e92eee50cf94ac65f9f726f779e4d1e778178bb0fd53ff7467aee28db",
+      "claimed": "6cdeb03e92eee50cf94ac65f9f726f779e4d1e778178bb0fd53ff7467aee28db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\element.shex",
+      "bytes": 381,
+      "sha256": "07dbe6b67470ca9fa0e0f36fd467eccda89d69e58976f4db4bf86b64b8a055fd",
+      "claimed": "07dbe6b67470ca9fa0e0f36fd467eccda89d69e58976f4db4bf86b64b8a055fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.10d",
+      "bytes": 728640,
+      "sha256": "d3254eae628b9f1785f2623954ed3e077336617ee8576664d14976212781bf5f",
+      "claimed": "d3254eae628b9f1785f2623954ed3e077336617ee8576664d14976212781bf5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.q42",
+      "bytes": 8362,
+      "sha256": "d98a863d461fc50707b077b7334df1ba427d74e947b063145831460e2476ca9d",
+      "claimed": "d98a863d461fc50707b077b7334df1ba427d74e947b063145831460e2476ca9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.sdfb",
+      "bytes": 347968,
+      "sha256": "bab6987f39d5be79c1b781ad33be88009e8c7cdf37d28bcd5cea0ebf6295bbe0",
+      "claimed": "bab6987f39d5be79c1b781ad33be88009e8c7cdf37d28bcd5cea0ebf6295bbe0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\anatomy\\anatomy.10d",
+      "bytes": 367744,
+      "sha256": "caba64a2d2475e7336be03d21aa8286a4310b3c98b0cb2e744b4057009c7fbef",
+      "claimed": "caba64a2d2475e7336be03d21aa8286a4310b3c98b0cb2e744b4057009c7fbef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\anatomy\\systemic-arterial-exterior.10d",
+      "bytes": 191168,
+      "sha256": "3427e1d9c7c1f2a60b80a52c349ea18841f42c48ab73e9aa3ae0253b015e785f",
+      "claimed": "3427e1d9c7c1f2a60b80a52c349ea18841f42c48ab73e9aa3ae0253b015e785f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\anatomy\\systemic-arterial-lumen-boundary.10d",
+      "bytes": 189824,
+      "sha256": "5752224880d12d44b3bbf05f7dae6a321c2b574308eecbfc5027dca683ca5253",
+      "claimed": "5752224880d12d44b3bbf05f7dae6a321c2b574308eecbfc5027dca683ca5253"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\controls\\axial-renal-aortic-ostia.10d",
+      "bytes": 150080,
+      "sha256": "41856f72391a4f37d0dab369ce410fb52cfde295d750b8dac20c83e2dad1962d",
+      "claimed": "41856f72391a4f37d0dab369ce410fb52cfde295d750b8dac20c83e2dad1962d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\controls\\coronal-full-aorto-iliac-tree.10d",
+      "bytes": 143808,
+      "sha256": "42921caa8a38a83c55d1cb2cfdff3b0c59924013a4c243e2e3c566d9c9eede89",
+      "claimed": "42921caa8a38a83c55d1cb2cfdff3b0c59924013a4c243e2e3c566d9c9eede89"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\controls\\sagittal-thoracoabdominal-visceral-branches.10d",
+      "bytes": 208448,
+      "sha256": "cd74ca3b9e9f32dd1f974f6de2f3f7c0893a97d5babb6103e9f16843cf327dfc",
+      "claimed": "cd74ca3b9e9f32dd1f974f6de2f3f7c0893a97d5babb6103e9f16843cf327dfc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\element.n3",
+      "bytes": 48166,
+      "sha256": "1091c49b3d2f9450ea1d8528f6018fb55a433c6610ceebd5b2c5e96e2fa7671d",
+      "claimed": "1091c49b3d2f9450ea1d8528f6018fb55a433c6610ceebd5b2c5e96e2fa7671d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\element.q42",
+      "bytes": 8362,
+      "sha256": "0cbbe086184227484e0d0ba809d63ef8df8e4fe59ded61510831c0501145ba12",
+      "claimed": "0cbbe086184227484e0d0ba809d63ef8df8e4fe59ded61510831c0501145ba12"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\element.shacl.ttl",
+      "bytes": 772,
+      "sha256": "6cdeb03e92eee50cf94ac65f9f726f779e4d1e778178bb0fd53ff7467aee28db",
+      "claimed": "6cdeb03e92eee50cf94ac65f9f726f779e4d1e778178bb0fd53ff7467aee28db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\element.shex",
+      "bytes": 381,
+      "sha256": "07dbe6b67470ca9fa0e0f36fd467eccda89d69e58976f4db4bf86b64b8a055fd",
+      "claimed": "07dbe6b67470ca9fa0e0f36fd467eccda89d69e58976f4db4bf86b64b8a055fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\history\\unscored-exact-primary\\axial-renal-aortic-ostia.json",
+      "bytes": 1014,
+      "sha256": "610dbfbc77fe167b2991f9c5494849006cf41302965257d3aa764643fe88c5bf",
+      "claimed": "610dbfbc77fe167b2991f9c5494849006cf41302965257d3aa764643fe88c5bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\history\\unscored-exact-primary\\coronal-full-aorto-iliac-tree.json",
+      "bytes": 1015,
+      "sha256": "c9925b6d974238a18ae40e65c09ad5fc0df94178f7b7ea3ebb4ffb9d482b9ba3",
+      "claimed": "c9925b6d974238a18ae40e65c09ad5fc0df94178f7b7ea3ebb4ffb9d482b9ba3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\history\\unscored-exact-primary\\sagittal-thoracoabdominal-visceral-branches.json",
+      "bytes": 1018,
+      "sha256": "cc88eb39d58bddbe0c4d5f3c12eeca68d20ea80c519f0cdf0782a4eaa53bee2a",
+      "claimed": "cc88eb39d58bddbe0c4d5f3c12eeca68d20ea80c519f0cdf0782a4eaa53bee2a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\history\\unscored-iliac\\axial-left-common-iliac-y145mm.json",
+      "bytes": 1389,
+      "sha256": "3fe11abc091d32f3e280ae5d1f48e37a45ddac7b7d2d706434abd8b0515fe8dd",
+      "claimed": "3fe11abc091d32f3e280ae5d1f48e37a45ddac7b7d2d706434abd8b0515fe8dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\history\\unscored-iliac\\diagnostic.json",
+      "bytes": 3075,
+      "sha256": "2f043af0b790fc49430f34bf9f88420da91a54c5f91c06414d650361c37e95b1",
+      "claimed": "2f043af0b790fc49430f34bf9f88420da91a54c5f91c06414d650361c37e95b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\history\\unscored-iliac\\iliac-pick.10d",
+      "bytes": 1064384,
+      "sha256": "79b80343ef6de8751c8be9a138931a1eefa2b879a3498f885d937198a897470f",
+      "claimed": "79b80343ef6de8751c8be9a138931a1eefa2b879a3498f885d937198a897470f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\history\\unscored-iliac\\iliac-pick.sdfb",
+      "bytes": 1047232,
+      "sha256": "8e3cf3da2fccc1cf9bc3c07403063d031d9b33127b8e237970e901d01c2f40fd",
+      "claimed": "8e3cf3da2fccc1cf9bc3c07403063d031d9b33127b8e237970e901d01c2f40fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\history\\unscored-iliac\\source.vibe",
+      "bytes": 33480,
+      "sha256": "06c3dc4011a86ad1592f88bac318eed95a555fcfe973cdace1a591f9cf230984",
+      "claimed": "06c3dc4011a86ad1592f88bac318eed95a555fcfe973cdace1a591f9cf230984"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\manifest.q42.yaml",
+      "bytes": 1562,
+      "sha256": "965ce020c23e083850aa205f6d725140719e59887a433aa499aaffd34691a247",
+      "claimed": "965ce020c23e083850aa205f6d725140719e59887a433aa499aaffd34691a247"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\motion\\descending-aortic-pulse-inferior.10d",
+      "bytes": 59072,
+      "sha256": "89e667a6fb8db4e868aa41ac32680ec4f6c93c5d4b81c4269c037db3d6484727",
+      "claimed": "89e667a6fb8db4e868aa41ac32680ec4f6c93c5d4b81c4269c037db3d6484727"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\motion\\descending-aortic-pulse-middle.10d",
+      "bytes": 59072,
+      "sha256": "781a23a39b7f3305efb7c22a3d6f05d7767c3f4e75fb70dda3f82bdf1b30e65e",
+      "claimed": "781a23a39b7f3305efb7c22a3d6f05d7767c3f4e75fb70dda3f82bdf1b30e65e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\motion\\descending-aortic-pulse-rest.10d",
+      "bytes": 59072,
+      "sha256": "ed7fa1b4ea4e047d2bf7ae7688d4b89e878f6ea0088d7b5b801446745b4c3c89",
+      "claimed": "ed7fa1b4ea4e047d2bf7ae7688d4b89e878f6ea0088d7b5b801446745b4c3c89"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\motion\\descending-aortic-pulse-superior.10d",
+      "bytes": 58816,
+      "sha256": "50a2299069e6adbb2cef5a2b30f3162cd7a10b3d0e80f9595723e3c8be29fe8b",
+      "claimed": "50a2299069e6adbb2cef5a2b30f3162cd7a10b3d0e80f9595723e3c8be29fe8b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\motion\\pulse-motion-proof.json",
+      "bytes": 2582,
+      "sha256": "2d215e7a836f7477a81c8c515e8c4a53d9aca7063102f628226cff983d89ce75",
+      "claimed": "2d215e7a836f7477a81c8c515e8c4a53d9aca7063102f628226cff983d89ce75"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\native-arterial-topology.json",
+      "bytes": 13232,
+      "sha256": "97720a7c57dd5a335d52bb826efee1a01e68125c8df0b89bccfb094f8cfa378b",
+      "claimed": "97720a7c57dd5a335d52bb826efee1a01e68125c8df0b89bccfb094f8cfa378b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\native-regional-cut-proof.json",
+      "bytes": 58189,
+      "sha256": "76cce49c477746aab4ffb9c481172db9998855fc96c199b44466295cd7b3bce0",
+      "claimed": "76cce49c477746aab4ffb9c481172db9998855fc96c199b44466295cd7b3bce0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\native-signed-ostial-routes.json",
+      "bytes": 128281,
+      "sha256": "9e3c17b7ceb2ef62c8d9c7eb879c3fea8b82ffd358c9d63a30bc85a576369fee",
+      "claimed": "9e3c17b7ceb2ef62c8d9c7eb879c3fea8b82ffd358c9d63a30bc85a576369fee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\native-vault-readback.json",
+      "bytes": 44363,
+      "sha256": "28f3fd20795203f6d6dc2844acf94e4f24156a280756e7c7792cdbe3f1c40bd1",
+      "claimed": "28f3fd20795203f6d6dc2844acf94e4f24156a280756e7c7792cdbe3f1c40bd1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\regions\\aortic-pick.10d",
+      "bytes": 258112,
+      "sha256": "b8a441516289738bb432cc6654fd457ffed4bd4ae76b8c8936bb2dfc4bdd9c28",
+      "claimed": "b8a441516289738bb432cc6654fd457ffed4bd4ae76b8c8936bb2dfc4bdd9c28"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\regions\\aortic-pick.sdfb",
+      "bytes": 233920,
+      "sha256": "35484740931349e21a3956a0ce647461e9a41605f5df7bd18470f8a04dd3ca30",
+      "claimed": "35484740931349e21a3956a0ce647461e9a41605f5df7bd18470f8a04dd3ca30"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\regions\\great-carotid-pick.10d",
+      "bytes": 2006528,
+      "sha256": "089410a1dcba741f7eebf76f00bc2429403c814319f591fa4fb59d22c451604a",
+      "claimed": "089410a1dcba741f7eebf76f00bc2429403c814319f591fa4fb59d22c451604a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\regions\\great-carotid-pick.sdfb",
+      "bytes": 1979200,
+      "sha256": "88f1127f444ac088f9d355aded4515f7cf8bef8b293ad2908da4864c8bb9c05e",
+      "claimed": "88f1127f444ac088f9d355aded4515f7cf8bef8b293ad2908da4864c8bb9c05e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\regions\\renal-pick.10d",
+      "bytes": 1397888,
+      "sha256": "48c699d6e3ab677e3881b0f1e2b7fe982bee2c32af2a522e8cf669a97e481cbf",
+      "claimed": "48c699d6e3ab677e3881b0f1e2b7fe982bee2c32af2a522e8cf669a97e481cbf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\regions\\renal-pick.sdfb",
+      "bytes": 1382464,
+      "sha256": "89604a742b14cf0962e14e494692b1e37da0e83a0819fc308c42876163853913",
+      "claimed": "89604a742b14cf0962e14e494692b1e37da0e83a0819fc308c42876163853913"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\rights\\authorship.n3",
+      "bytes": 775,
+      "sha256": "f80c034c9ea61b52c308c15f0310c3986d8d9c2a8e94c8e3a7898387660b424f",
+      "claimed": "f80c034c9ea61b52c308c15f0310c3986d8d9c2a8e94c8e3a7898387660b424f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\sections\\axial-descending-aorta-y60mm.json",
+      "bytes": 1386,
+      "sha256": "db89d039f37d324e3628ba48551fe86c8b49b5c7c2e6a135da7aa0d3da67bb52",
+      "claimed": "db89d039f37d324e3628ba48551fe86c8b49b5c7c2e6a135da7aa0d3da67bb52"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\sections\\axial-left-common-carotid-y395mm.json",
+      "bytes": 1408,
+      "sha256": "8d1be0793584a16273ee337e03a3fe61d187010b473889d1411d09f478de766d",
+      "claimed": "8d1be0793584a16273ee337e03a3fe61d187010b473889d1411d09f478de766d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\sections\\axial-right-renal-artery-y13mm.json",
+      "bytes": 1390,
+      "sha256": "638ccd4a4dc3d6b2acdc6d302300deded03dd72724365b6346152345f0fdddf6",
+      "claimed": "638ccd4a4dc3d6b2acdc6d302300deded03dd72724365b6346152345f0fdddf6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\source\\aortic-pick.vibe",
+      "bytes": 49442,
+      "sha256": "92e53d5895389f349fc2082f4bf61ac26a3d1205b42c00b04fc7f9e8515e0b9f",
+      "claimed": "92e53d5895389f349fc2082f4bf61ac26a3d1205b42c00b04fc7f9e8515e0b9f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\source\\arteries.py",
+      "bytes": 16082,
+      "sha256": "f1d7758622c89d4c057cba289c495c05f5c015d6eef1a6003d026b0bd1dc9729",
+      "claimed": "f1d7758622c89d4c057cba289c495c05f5c015d6eef1a6003d026b0bd1dc9729"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\source\\author.py",
+      "bytes": 9933,
+      "sha256": "285272bc4c31caa900f52266c5d47f51b6dc5c8a263315e489abd15bd6153d56",
+      "claimed": "285272bc4c31caa900f52266c5d47f51b6dc5c8a263315e489abd15bd6153d56"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\source\\crossings.py",
+      "bytes": 5143,
+      "sha256": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc",
+      "claimed": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\source\\exact_controls.py",
+      "bytes": 1320,
+      "sha256": "e4df4bdfc39e74996aea5fd8df9e4c5646ffdd3b4a6605036d8f6ebc096e9b1d",
+      "claimed": "e4df4bdfc39e74996aea5fd8df9e4c5646ffdd3b4a6605036d8f6ebc096e9b1d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\source\\great-carotid-pick.vibe",
+      "bytes": 33455,
+      "sha256": "28abb64419ad6eaa94a036adac9a2d5ab79ed2b00cc72d683b37f7501ac4f466",
+      "claimed": "28abb64419ad6eaa94a036adac9a2d5ab79ed2b00cc72d683b37f7501ac4f466"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\source\\native-whole-field.vibe",
+      "bytes": 1152968,
+      "sha256": "5166722f3842998967439b9be0029a168d0d58248bd5012e7c0b3f20f37dd5d3",
+      "claimed": "5166722f3842998967439b9be0029a168d0d58248bd5012e7c0b3f20f37dd5d3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\source\\native_pipeline.py",
+      "bytes": 17051,
+      "sha256": "ecba4cfdb43a3b7478eaecd3c8e32dc94d1c581efd6b5fc635aa9305652f9772",
+      "claimed": "ecba4cfdb43a3b7478eaecd3c8e32dc94d1c581efd6b5fc635aa9305652f9772"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\source\\physical.py",
+      "bytes": 10967,
+      "sha256": "86a357e1e7751907649ddf954d25fb4215cd9044f43885cfeed189a29076f22e",
+      "claimed": "86a357e1e7751907649ddf954d25fb4215cd9044f43885cfeed189a29076f22e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\source\\probe_native.py",
+      "bytes": 1377,
+      "sha256": "e19dcacab4c7da3c5b9ce7554d0c4a489aa04a349b795ad6d0d40a8504dcfa5e",
+      "claimed": "e19dcacab4c7da3c5b9ce7554d0c4a489aa04a349b795ad6d0d40a8504dcfa5e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\source\\pulse-inferior.vibe",
+      "bytes": 122602,
+      "sha256": "b6222575db6ea2dbbe9d3392010729e6e6a050b09ae15fce00bdf3466db7a49d",
+      "claimed": "b6222575db6ea2dbbe9d3392010729e6e6a050b09ae15fce00bdf3466db7a49d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\source\\pulse-middle.vibe",
+      "bytes": 122534,
+      "sha256": "9ebdb9221eed7de256f4c1cdd43e3848d02e7c0c7fcd506f070f78b9e97ef26c",
+      "claimed": "9ebdb9221eed7de256f4c1cdd43e3848d02e7c0c7fcd506f070f78b9e97ef26c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\source\\pulse-rest.vibe",
+      "bytes": 122559,
+      "sha256": "f6d953d6474ad19ee822c7d03f54da769ba737f1717781860939cca8f26c6760",
+      "claimed": "f6d953d6474ad19ee822c7d03f54da769ba737f1717781860939cca8f26c6760"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\source\\pulse-superior.vibe",
+      "bytes": 122572,
+      "sha256": "512f99028e5d46c768f19afb82cacd75d863337ac7128849cab4983f9d4a68b4",
+      "claimed": "512f99028e5d46c768f19afb82cacd75d863337ac7128849cab4983f9d4a68b4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\source\\pulse.py",
+      "bytes": 3574,
+      "sha256": "2131c0b3af1405ebf146b691845c71ccc7fa48ee15cc59ed8f34ee76840b78dc",
+      "claimed": "2131c0b3af1405ebf146b691845c71ccc7fa48ee15cc59ed8f34ee76840b78dc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\source\\release.py",
+      "bytes": 13159,
+      "sha256": "e8f40b6be9136e2d8f5ea444b00c5b03953daf05ffb948850a00b3ba232d13ea",
+      "claimed": "e8f40b6be9136e2d8f5ea444b00c5b03953daf05ffb948850a00b3ba232d13ea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\source\\renal-pick.vibe",
+      "bytes": 23987,
+      "sha256": "4aee55c8d614dab1d0a7496be594a88f324d185b033bbee1f7d457d12a10e1e2",
+      "claimed": "4aee55c8d614dab1d0a7496be594a88f324d185b033bbee1f7d457d12a10e1e2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\source\\renal_cap.py",
+      "bytes": 6018,
+      "sha256": "1d802843db27ec490b39993c51a8fcabf4cc7f74bda55567ef1d4f0317fda3a5",
+      "claimed": "1d802843db27ec490b39993c51a8fcabf4cc7f74bda55567ef1d4f0317fda3a5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\source\\semantics.py",
+      "bytes": 10922,
+      "sha256": "bad74a87d14baf417af9262ea3eca3e80b18986ba2601eb61f3eb5695fbe15c3",
+      "claimed": "bad74a87d14baf417af9262ea3eca3e80b18986ba2601eb61f3eb5695fbe15c3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\source-register.json",
+      "bytes": 3696,
+      "sha256": "ef0ef0ed352eb97bdbd63f3f2df5b66ec9026c076597347701244172fd2758bd",
+      "claimed": "ef0ef0ed352eb97bdbd63f3f2df5b66ec9026c076597347701244172fd2758bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\spatial-rules.n3",
+      "bytes": 487,
+      "sha256": "674f118876ae42d3449a76a859c20a002baa1fe5cd70a357d37bd3ac439a65d0",
+      "claimed": "674f118876ae42d3449a76a859c20a002baa1fe5cd70a357d37bd3ac439a65d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\export\\species.md",
+      "bytes": 987,
+      "sha256": "eff4f446a1108108833ca337e86dc832c53e39c5a2c862872119b12ef6d2c82d",
+      "claimed": "eff4f446a1108108833ca337e86dc832c53e39c5a2c862872119b12ef6d2c82d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\iliac-native-alias-diagnostic.json",
+      "bytes": 3075,
+      "sha256": "2f043af0b790fc49430f34bf9f88420da91a54c5f91c06414d650361c37e95b1",
+      "claimed": "2f043af0b790fc49430f34bf9f88420da91a54c5f91c06414d650361c37e95b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\manifest.q42.yaml",
+      "bytes": 1562,
+      "sha256": "965ce020c23e083850aa205f6d725140719e59887a433aa499aaffd34691a247",
+      "claimed": "965ce020c23e083850aa205f6d725140719e59887a433aa499aaffd34691a247"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\native-arterial-topology.json",
+      "bytes": 13232,
+      "sha256": "97720a7c57dd5a335d52bb826efee1a01e68125c8df0b89bccfb094f8cfa378b",
+      "claimed": "97720a7c57dd5a335d52bb826efee1a01e68125c8df0b89bccfb094f8cfa378b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\native-model-validation.json",
+      "bytes": 3824,
+      "sha256": "ee736b9121cacd0599543bb8c1d0f6312bbff6970e2ae40c1ef58517ab2e128d",
+      "claimed": "ee736b9121cacd0599543bb8c1d0f6312bbff6970e2ae40c1ef58517ab2e128d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\native-regional-cut-proof.json",
+      "bytes": 58189,
+      "sha256": "76cce49c477746aab4ffb9c481172db9998855fc96c199b44466295cd7b3bce0",
+      "claimed": "76cce49c477746aab4ffb9c481172db9998855fc96c199b44466295cd7b3bce0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\native-signed-ostial-routes.json",
+      "bytes": 128281,
+      "sha256": "9e3c17b7ceb2ef62c8d9c7eb879c3fea8b82ffd358c9d63a30bc85a576369fee",
+      "claimed": "9e3c17b7ceb2ef62c8d9c7eb879c3fea8b82ffd358c9d63a30bc85a576369fee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\native-vault-readback.json",
+      "bytes": 44363,
+      "sha256": "28f3fd20795203f6d6dc2844acf94e4f24156a280756e7c7792cdbe3f1c40bd1",
+      "claimed": "28f3fd20795203f6d6dc2844acf94e4f24156a280756e7c7792cdbe3f1c40bd1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\native-verify.json",
+      "bytes": 6545,
+      "sha256": "4f4dde8996a3bcf089083a63c9edbfa3e1c651c5b4f85f954a7f5d46721201df",
+      "claimed": "4f4dde8996a3bcf089083a63c9edbfa3e1c651c5b4f85f954a7f5d46721201df"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\pack.log",
+      "bytes": 673,
+      "sha256": "7e5a4731e6a721117211ee23ff3d91c62f078570cb24c85b3043fe6ff9aef763",
+      "claimed": "7e5a4731e6a721117211ee23ff3d91c62f078570cb24c85b3043fe6ff9aef763"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\parameter-ledger.json",
+      "bytes": 4052,
+      "sha256": "b918050de72d99e9263164375b46d8e0a614f0da6225bdd5961ded382930c798",
+      "claimed": "b918050de72d99e9263164375b46d8e0a614f0da6225bdd5961ded382930c798"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 209570,
+      "sha256": "7edeff82b31c80a23017295efcc9ab1cc7af5c7e43c73e101a2ef8b2d1b6367d",
+      "claimed": "7edeff82b31c80a23017295efcc9ab1cc7af5c7e43c73e101a2ef8b2d1b6367d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\preview\\index.html",
+      "bytes": 856712,
+      "sha256": "e7b2dcd183c1454d7aa7ee1f1704a925844d15283999b657fd927f95de3be7ba",
+      "claimed": "e7b2dcd183c1454d7aa7ee1f1704a925844d15283999b657fd927f95de3be7ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\preview\\review-receipt.json",
+      "bytes": 4061,
+      "sha256": "8df93db0925315d06d660a209d7a2fc2c7160d8df58411c84c1afa854281251b",
+      "claimed": "8df93db0925315d06d660a209d7a2fc2c7160d8df58411c84c1afa854281251b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 190881,
+      "sha256": "2ccd0264d29401ff64bf55ba695887477adabcbbdaaf1d8bb0472dc35429c1e2",
+      "claimed": "2ccd0264d29401ff64bf55ba695887477adabcbbdaaf1d8bb0472dc35429c1e2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 224653,
+      "sha256": "3a510f6872b9d85474f5eb9fa65aed0f920a67a274ea41d1a346fceda69ec957",
+      "claimed": "3a510f6872b9d85474f5eb9fa65aed0f920a67a274ea41d1a346fceda69ec957"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\preview.log",
+      "bytes": 126,
+      "sha256": "d6d2db531d6bea73f3e7747ffa1d04788285d78990e93264d14246b32caec342",
+      "claimed": "d6d2db531d6bea73f3e7747ffa1d04788285d78990e93264d14246b32caec342"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\rights\\authorship.n3",
+      "bytes": 775,
+      "sha256": "f80c034c9ea61b52c308c15f0310c3986d8d9c2a8e94c8e3a7898387660b424f",
+      "claimed": "f80c034c9ea61b52c308c15f0310c3986d8d9c2a8e94c8e3a7898387660b424f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\source-register.json",
+      "bytes": 3696,
+      "sha256": "ef0ef0ed352eb97bdbd63f3f2df5b66ec9026c076597347701244172fd2758bd",
+      "claimed": "ef0ef0ed352eb97bdbd63f3f2df5b66ec9026c076597347701244172fd2758bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\spatial-rules.n3",
+      "bytes": 487,
+      "sha256": "674f118876ae42d3449a76a859c20a002baa1fe5cd70a357d37bd3ac439a65d0",
+      "claimed": "674f118876ae42d3449a76a859c20a002baa1fe5cd70a357d37bd3ac439a65d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\species.md",
+      "bytes": 987,
+      "sha256": "eff4f446a1108108833ca337e86dc832c53e39c5a2c862872119b12ef6d2c82d",
+      "claimed": "eff4f446a1108108833ca337e86dc832c53e39c5a2c862872119b12ef6d2c82d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\strict\\adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.hmc",
+      "bytes": 28709607,
+      "sha256": "393d1b4be7bdcb85dc0527b0e23fdd332082029acf66812949094bab4e3eec2d",
+      "claimed": "393d1b4be7bdcb85dc0527b0e23fdd332082029acf66812949094bab4e3eec2d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\strict-members.json",
+      "bytes": 11111,
+      "sha256": "446579db11890dbf9c4323e8a54fdcdef64051339d60ae10808f71b6dd64aad0",
+      "claimed": "446579db11890dbf9c4323e8a54fdcdef64051339d60ae10808f71b6dd64aad0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\strict.log",
+      "bytes": 462,
+      "sha256": "7c0fa2032b1c3062b1042413dfe7323bcfcd99a0818e28382f4fcf311f94936d",
+      "claimed": "7c0fa2032b1c3062b1042413dfe7323bcfcd99a0818e28382f4fcf311f94936d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\target-review-inputs.json",
+      "bytes": 79378,
+      "sha256": "fcf544a813e57f029ec36a7d6baf6261d444818013de8760bd18da42e788855e",
+      "claimed": "fcf544a813e57f029ec36a7d6baf6261d444818013de8760bd18da42e788855e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\crossings.py",
+      "bytes": 5143,
+      "sha256": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc",
+      "claimed": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\exact_controls.py",
+      "bytes": 1320,
+      "sha256": "e4df4bdfc39e74996aea5fd8df9e4c5646ffdd3b4a6605036d8f6ebc096e9b1d",
+      "claimed": "e4df4bdfc39e74996aea5fd8df9e4c5646ffdd3b4a6605036d8f6ebc096e9b1d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-exact-primary-controls\\export\\axial-renal-aortic-ostia.json",
+      "bytes": 1014,
+      "sha256": "610dbfbc77fe167b2991f9c5494849006cf41302965257d3aa764643fe88c5bf",
+      "claimed": "610dbfbc77fe167b2991f9c5494849006cf41302965257d3aa764643fe88c5bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-exact-primary-controls\\export\\coronal-full-aorto-iliac-tree.json",
+      "bytes": 1015,
+      "sha256": "c9925b6d974238a18ae40e65c09ad5fc0df94178f7b7ea3ebb4ffb9d482b9ba3",
+      "claimed": "c9925b6d974238a18ae40e65c09ad5fc0df94178f7b7ea3ebb4ffb9d482b9ba3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-exact-primary-controls\\export\\sagittal-thoracoabdominal-visceral-branches.json",
+      "bytes": 1018,
+      "sha256": "cc88eb39d58bddbe0c4d5f3c12eeca68d20ea80c519f0cdf0782a4eaa53bee2a",
+      "claimed": "cc88eb39d58bddbe0c4d5f3c12eeca68d20ea80c519f0cdf0782a4eaa53bee2a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-f\\geometry-offset\\export\\anatomy.10d",
+      "bytes": 367744,
+      "sha256": "caba64a2d2475e7336be03d21aa8286a4310b3c98b0cb2e744b4057009c7fbef",
+      "claimed": "caba64a2d2475e7336be03d21aa8286a4310b3c98b0cb2e744b4057009c7fbef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-f\\geometry-offset\\export\\controls\\axial-renal-aortic-ostia.10d",
+      "bytes": 150080,
+      "sha256": "41856f72391a4f37d0dab369ce410fb52cfde295d750b8dac20c83e2dad1962d",
+      "claimed": "41856f72391a4f37d0dab369ce410fb52cfde295d750b8dac20c83e2dad1962d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-f\\geometry-offset\\export\\controls\\coronal-full-aorto-iliac-tree.10d",
+      "bytes": 143808,
+      "sha256": "42921caa8a38a83c55d1cb2cfdff3b0c59924013a4c243e2e3c566d9c9eede89",
+      "claimed": "42921caa8a38a83c55d1cb2cfdff3b0c59924013a4c243e2e3c566d9c9eede89"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-f\\geometry-offset\\export\\controls\\sagittal-thoracoabdominal-visceral-branches.10d",
+      "bytes": 208448,
+      "sha256": "cd74ca3b9e9f32dd1f974f6de2f3f7c0893a97d5babb6103e9f16843cf327dfc",
+      "claimed": "cd74ca3b9e9f32dd1f974f6de2f3f7c0893a97d5babb6103e9f16843cf327dfc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-f\\geometry-offset\\export\\systemic-arterial-exterior.10d",
+      "bytes": 191168,
+      "sha256": "3427e1d9c7c1f2a60b80a52c349ea18841f42c48ab73e9aa3ae0253b015e785f",
+      "claimed": "3427e1d9c7c1f2a60b80a52c349ea18841f42c48ab73e9aa3ae0253b015e785f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-f\\geometry-offset\\export\\systemic-arterial-lumen-boundary.10d",
+      "bytes": 189824,
+      "sha256": "5752224880d12d44b3bbf05f7dae6a321c2b574308eecbfc5027dca683ca5253",
+      "claimed": "5752224880d12d44b3bbf05f7dae6a321c2b574308eecbfc5027dca683ca5253"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-f\\primary-offset\\export\\adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.10d",
+      "bytes": 728640,
+      "sha256": "d3254eae628b9f1785f2623954ed3e077336617ee8576664d14976212781bf5f",
+      "claimed": "d3254eae628b9f1785f2623954ed3e077336617ee8576664d14976212781bf5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-f\\primary-offset\\export\\adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.sdfb",
+      "bytes": 347968,
+      "sha256": "bab6987f39d5be79c1b781ad33be88009e8c7cdf37d28bcd5cea0ebf6295bbe0",
+      "claimed": "bab6987f39d5be79c1b781ad33be88009e8c7cdf37d28bcd5cea0ebf6295bbe0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-f\\primary-offset\\source.vibe",
+      "bytes": 1152968,
+      "sha256": "5166722f3842998967439b9be0029a168d0d58248bd5012e7c0b3f20f37dd5d3",
+      "claimed": "5166722f3842998967439b9be0029a168d0d58248bd5012e7c0b3f20f37dd5d3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-a\\aortic-pick\\export\\aortic-pick.10d",
+      "bytes": 258112,
+      "sha256": "b8a441516289738bb432cc6654fd457ffed4bd4ae76b8c8936bb2dfc4bdd9c28",
+      "claimed": "b8a441516289738bb432cc6654fd457ffed4bd4ae76b8c8936bb2dfc4bdd9c28"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-a\\aortic-pick\\export\\aortic-pick.sdfb",
+      "bytes": 233920,
+      "sha256": "35484740931349e21a3956a0ce647461e9a41605f5df7bd18470f8a04dd3ca30",
+      "claimed": "35484740931349e21a3956a0ce647461e9a41605f5df7bd18470f8a04dd3ca30"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-a\\aortic-pick\\export\\sections\\axial-descending-aorta-y60mm.json",
+      "bytes": 1386,
+      "sha256": "db89d039f37d324e3628ba48551fe86c8b49b5c7c2e6a135da7aa0d3da67bb52",
+      "claimed": "db89d039f37d324e3628ba48551fe86c8b49b5c7c2e6a135da7aa0d3da67bb52"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-a\\aortic-pick\\source.vibe",
+      "bytes": 49442,
+      "sha256": "92e53d5895389f349fc2082f4bf61ac26a3d1205b42c00b04fc7f9e8515e0b9f",
+      "claimed": "92e53d5895389f349fc2082f4bf61ac26a3d1205b42c00b04fc7f9e8515e0b9f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-b\\great-carotid-pick-refine\\export\\great-carotid-pick.10d",
+      "bytes": 2006528,
+      "sha256": "089410a1dcba741f7eebf76f00bc2429403c814319f591fa4fb59d22c451604a",
+      "claimed": "089410a1dcba741f7eebf76f00bc2429403c814319f591fa4fb59d22c451604a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-b\\great-carotid-pick-refine\\export\\great-carotid-pick.sdfb",
+      "bytes": 1979200,
+      "sha256": "88f1127f444ac088f9d355aded4515f7cf8bef8b293ad2908da4864c8bb9c05e",
+      "claimed": "88f1127f444ac088f9d355aded4515f7cf8bef8b293ad2908da4864c8bb9c05e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-b\\great-carotid-pick-refine\\export\\sections\\axial-left-common-carotid-y395mm.json",
+      "bytes": 1408,
+      "sha256": "8d1be0793584a16273ee337e03a3fe61d187010b473889d1411d09f478de766d",
+      "claimed": "8d1be0793584a16273ee337e03a3fe61d187010b473889d1411d09f478de766d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-b\\great-carotid-pick-refine\\source.vibe",
+      "bytes": 33455,
+      "sha256": "28abb64419ad6eaa94a036adac9a2d5ab79ed2b00cc72d683b37f7501ac4f466",
+      "claimed": "28abb64419ad6eaa94a036adac9a2d5ab79ed2b00cc72d683b37f7501ac4f466"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-b\\iliac-pick-refine\\export\\iliac-pick.10d",
+      "bytes": 1064384,
+      "sha256": "79b80343ef6de8751c8be9a138931a1eefa2b879a3498f885d937198a897470f",
+      "claimed": "79b80343ef6de8751c8be9a138931a1eefa2b879a3498f885d937198a897470f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-b\\iliac-pick-refine\\export\\iliac-pick.sdfb",
+      "bytes": 1047232,
+      "sha256": "8e3cf3da2fccc1cf9bc3c07403063d031d9b33127b8e237970e901d01c2f40fd",
+      "claimed": "8e3cf3da2fccc1cf9bc3c07403063d031d9b33127b8e237970e901d01c2f40fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-b\\iliac-pick-refine\\export\\sections\\axial-left-common-iliac-y145mm.json",
+      "bytes": 1389,
+      "sha256": "3fe11abc091d32f3e280ae5d1f48e37a45ddac7b7d2d706434abd8b0515fe8dd",
+      "claimed": "3fe11abc091d32f3e280ae5d1f48e37a45ddac7b7d2d706434abd8b0515fe8dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-b\\iliac-pick-refine\\source.vibe",
+      "bytes": 33480,
+      "sha256": "06c3dc4011a86ad1592f88bac318eed95a555fcfe973cdace1a591f9cf230984",
+      "claimed": "06c3dc4011a86ad1592f88bac318eed95a555fcfe973cdace1a591f9cf230984"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-b\\renal-pick-refine\\export\\renal-pick.10d",
+      "bytes": 1397888,
+      "sha256": "48c699d6e3ab677e3881b0f1e2b7fe982bee2c32af2a522e8cf669a97e481cbf",
+      "claimed": "48c699d6e3ab677e3881b0f1e2b7fe982bee2c32af2a522e8cf669a97e481cbf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-b\\renal-pick-refine\\export\\renal-pick.sdfb",
+      "bytes": 1382464,
+      "sha256": "89604a742b14cf0962e14e494692b1e37da0e83a0819fc308c42876163853913",
+      "claimed": "89604a742b14cf0962e14e494692b1e37da0e83a0819fc308c42876163853913"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-b\\renal-pick-refine\\export\\sections\\axial-right-renal-artery-y13mm.json",
+      "bytes": 1390,
+      "sha256": "638ccd4a4dc3d6b2acdc6d302300deded03dd72724365b6346152345f0fdddf6",
+      "claimed": "638ccd4a4dc3d6b2acdc6d302300deded03dd72724365b6346152345f0fdddf6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-b\\renal-pick-refine\\source.vibe",
+      "bytes": 23987,
+      "sha256": "4aee55c8d614dab1d0a7496be594a88f324d185b033bbee1f7d457d12a10e1e2",
+      "claimed": "4aee55c8d614dab1d0a7496be594a88f324d185b033bbee1f7d457d12a10e1e2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-motion\\inferior\\export\\descending-aortic-pulse-inferior.10d",
+      "bytes": 59072,
+      "sha256": "89e667a6fb8db4e868aa41ac32680ec4f6c93c5d4b81c4269c037db3d6484727",
+      "claimed": "89e667a6fb8db4e868aa41ac32680ec4f6c93c5d4b81c4269c037db3d6484727"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-motion\\inferior\\source.vibe",
+      "bytes": 122602,
+      "sha256": "b6222575db6ea2dbbe9d3392010729e6e6a050b09ae15fce00bdf3466db7a49d",
+      "claimed": "b6222575db6ea2dbbe9d3392010729e6e6a050b09ae15fce00bdf3466db7a49d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-motion\\middle\\export\\descending-aortic-pulse-middle.10d",
+      "bytes": 59072,
+      "sha256": "781a23a39b7f3305efb7c22a3d6f05d7767c3f4e75fb70dda3f82bdf1b30e65e",
+      "claimed": "781a23a39b7f3305efb7c22a3d6f05d7767c3f4e75fb70dda3f82bdf1b30e65e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-motion\\middle\\source.vibe",
+      "bytes": 122534,
+      "sha256": "9ebdb9221eed7de256f4c1cdd43e3848d02e7c0c7fcd506f070f78b9e97ef26c",
+      "claimed": "9ebdb9221eed7de256f4c1cdd43e3848d02e7c0c7fcd506f070f78b9e97ef26c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-motion\\rest\\export\\descending-aortic-pulse-rest.10d",
+      "bytes": 59072,
+      "sha256": "ed7fa1b4ea4e047d2bf7ae7688d4b89e878f6ea0088d7b5b801446745b4c3c89",
+      "claimed": "ed7fa1b4ea4e047d2bf7ae7688d4b89e878f6ea0088d7b5b801446745b4c3c89"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-motion\\rest\\source.vibe",
+      "bytes": 122559,
+      "sha256": "f6d953d6474ad19ee822c7d03f54da769ba737f1717781860939cca8f26c6760",
+      "claimed": "f6d953d6474ad19ee822c7d03f54da769ba737f1717781860939cca8f26c6760"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-motion\\superior\\export\\descending-aortic-pulse-superior.10d",
+      "bytes": 58816,
+      "sha256": "50a2299069e6adbb2cef5a2b30f3162cd7a10b3d0e80f9595723e3c8be29fe8b",
+      "claimed": "50a2299069e6adbb2cef5a2b30f3162cd7a10b3d0e80f9595723e3c8be29fe8b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-motion\\superior\\source.vibe",
+      "bytes": 122572,
+      "sha256": "512f99028e5d46c768f19afb82cacd75d863337ac7128849cab4983f9d4a68b4",
+      "claimed": "512f99028e5d46c768f19afb82cacd75d863337ac7128849cab4983f9d4a68b4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native_pipeline.py",
+      "bytes": 17051,
+      "sha256": "ecba4cfdb43a3b7478eaecd3c8e32dc94d1c581efd6b5fc635aa9305652f9772",
+      "claimed": "ecba4cfdb43a3b7478eaecd3c8e32dc94d1c581efd6b5fc635aa9305652f9772"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\physical.py",
+      "bytes": 10967,
+      "sha256": "86a357e1e7751907649ddf954d25fb4215cd9044f43885cfeed189a29076f22e",
+      "claimed": "86a357e1e7751907649ddf954d25fb4215cd9044f43885cfeed189a29076f22e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\probe_native.py",
+      "bytes": 1377,
+      "sha256": "e19dcacab4c7da3c5b9ce7554d0c4a489aa04a349b795ad6d0d40a8504dcfa5e",
+      "claimed": "e19dcacab4c7da3c5b9ce7554d0c4a489aa04a349b795ad6d0d40a8504dcfa5e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\pulse-motion-proof.json",
+      "bytes": 2582,
+      "sha256": "2d215e7a836f7477a81c8c515e8c4a53d9aca7063102f628226cff983d89ce75",
+      "claimed": "2d215e7a836f7477a81c8c515e8c4a53d9aca7063102f628226cff983d89ce75"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\pulse.py",
+      "bytes": 3574,
+      "sha256": "2131c0b3af1405ebf146b691845c71ccc7fa48ee15cc59ed8f34ee76840b78dc",
+      "claimed": "2131c0b3af1405ebf146b691845c71ccc7fa48ee15cc59ed8f34ee76840b78dc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\release.py",
+      "bytes": 13159,
+      "sha256": "e8f40b6be9136e2d8f5ea444b00c5b03953daf05ffb948850a00b3ba232d13ea",
+      "claimed": "e8f40b6be9136e2d8f5ea444b00c5b03953daf05ffb948850a00b3ba232d13ea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\renal_cap.py",
+      "bytes": 6018,
+      "sha256": "1d802843db27ec490b39993c51a8fcabf4cc7f74bda55567ef1d4f0317fda3a5",
+      "claimed": "1d802843db27ec490b39993c51a8fcabf4cc7f74bda55567ef1d4f0317fda3a5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\selection.json",
+      "bytes": 7249,
+      "sha256": "1de741995c474d02672568f7476f35c7ffb1fecb80eacd305584427f9db9d6b5",
+      "claimed": "1de741995c474d02672568f7476f35c7ffb1fecb80eacd305584427f9db9d6b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\semantics.py",
+      "bytes": 10922,
+      "sha256": "bad74a87d14baf417af9262ea3eca3e80b18986ba2601eb61f3eb5695fbe15c3",
+      "claimed": "bad74a87d14baf417af9262ea3eca3e80b18986ba2601eb61f3eb5695fbe15c3"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-exact-primary-controls\\native.hmc",
+      "bytes": 760213,
+      "sha256": "c641671709a9200170aeb06ecbe4fbc2970e2fa8dd9bd2d003ed628943ec5cc0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-motion\\inferior\\native.hmc",
+      "bytes": 197992,
+      "sha256": "a2967ce74b4bc0f1b7efcee532a576587c6d16b3fe260fccea7823380e2a261c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-motion\\middle\\native.hmc",
+      "bytes": 197985,
+      "sha256": "55ce795f677483303a1738bcd9e19b057b5a14f9212152707ed4efb1e3b44826"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-motion\\rest\\native.hmc",
+      "bytes": 197972,
+      "sha256": "c94c56e8dd8d96f5d270398f9461fa11b4555aa82cca8996f4d489249cbc98ce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-motion\\superior\\native.hmc",
+      "bytes": 197987,
+      "sha256": "e9db8587063458e34f59c24a867d05c5cd1044b981839ea99b37b0b638f3f887"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-refined\\great-carotid-pick-refine\\native.hmc",
+      "bytes": 4049317,
+      "sha256": "e49d25b4e8ca0b46082bafb5c82f6e5e850076a051e8a371b717e5a072e702c2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-refined\\iliac-pick-refine\\native.hmc",
+      "bytes": 2173334,
+      "sha256": "c1a44ad4cd3cf777939adb675bf6ce47d4b992837c69efbf7e63276fcb737566"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-refined\\renal-pick-refine\\native.hmc",
+      "bytes": 2832791,
+      "sha256": "2ec2b01a9abcffb17ad3c234ecd93189d818d1ad57574ec7aa2bef5daa7abbba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-c\\iliac-pick-refine\\native.hmc",
+      "bytes": 2173330,
+      "sha256": "ef46c40f1b4d89474e87b7829d6faab58c52839b368e6ca0ee834eb8814a1f07"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-b\\great-carotid-pick-refine\\native.hmc",
+      "bytes": 4049317,
+      "sha256": "e49d25b4e8ca0b46082bafb5c82f6e5e850076a051e8a371b717e5a072e702c2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-b\\iliac-pick-refine\\native.hmc",
+      "bytes": 2173334,
+      "sha256": "c1a44ad4cd3cf777939adb675bf6ce47d4b992837c69efbf7e63276fcb737566"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-b\\renal-pick-refine\\native.hmc",
+      "bytes": 2832791,
+      "sha256": "2ec2b01a9abcffb17ad3c234ecd93189d818d1ad57574ec7aa2bef5daa7abbba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-a\\aortic-pick\\native.hmc",
+      "bytes": 575904,
+      "sha256": "ec874f983775525c2f61c0b83cc50ea63a259a837f50b4da71582d6cff40e66b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-a\\great-carotid-pick\\native.hmc",
+      "bytes": 563624,
+      "sha256": "bcf0083742dd6e65972305b57be227fb50462e2800fc7ab2d6acab6fa91d2064"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-a\\iliac-pick\\native.hmc",
+      "bytes": 371098,
+      "sha256": "70871401185045653214a12e1f9932902411c6afac942d799c2c6a99c960f0d9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-a\\renal-pick\\native.hmc",
+      "bytes": 457101,
+      "sha256": "541329e6be7e07fdee1587357159fce11c6e49993ff8c43473198c7878c8122c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-f\\geometry-offset\\native.hmc",
+      "bytes": 2442979,
+      "sha256": "7b13a7cfad54d2ae4966a0a7bc4cd0e9b448ed49c2a4c1f3ea6979269a76c714"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-f\\primary-offset\\native.hmc",
+      "bytes": 2968221,
+      "sha256": "453ad82c446048d4b6a924912d3a7c59c785a69f806382e6d4e983e5ae4c86b4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-e\\geometry-offset\\native.hmc",
+      "bytes": 2438875,
+      "sha256": "a60e4703358085d122f7fe7459d5350c9f8ab25b5ef226a6d553c30fb0c19f86"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-refined\\renal-pick-refine\\export\\renal-pick.10d",
+      "bytes": 1397888,
+      "sha256": "48c699d6e3ab677e3881b0f1e2b7fe982bee2c32af2a522e8cf669a97e481cbf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-refined\\iliac-pick-refine\\export\\iliac-pick.10d",
+      "bytes": 1064384,
+      "sha256": "79b80343ef6de8751c8be9a138931a1eefa2b879a3498f885d937198a897470f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-refined\\great-carotid-pick-refine\\export\\great-carotid-pick.10d",
+      "bytes": 2006528,
+      "sha256": "089410a1dcba741f7eebf76f00bc2429403c814319f591fa4fb59d22c451604a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-c\\iliac-pick-refine\\export\\iliac-pick.10d",
+      "bytes": 1064320,
+      "sha256": "261898492f26ba46bfda68abcf03b2be850d911d26442b4d25e7ed35dcfac65e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-a\\renal-pick\\export\\renal-pick.10d",
+      "bytes": 209024,
+      "sha256": "16b1b6cffdb29987c20e5dc043cbf9eb6bf930ba541e1ce00234c8f29abb75a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-a\\iliac-pick\\export\\iliac-pick.10d",
+      "bytes": 163520,
+      "sha256": "7a09a58693fb5b0fef36f38dac4f7a3895eaa1b58082ec861cf27436392010ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-a\\great-carotid-pick\\export\\great-carotid-pick.10d",
+      "bytes": 262400,
+      "sha256": "a716b9cb8ea3315f2af0b2ac0d3a4c144868f33d1dea81deec09a7614752464c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-f\\primary-offset\\export\\whole\\primary-unrigged.10d",
+      "bytes": 716800,
+      "sha256": "aad9ee6de8489808b67ef082aeb21f91f9d025ce5fcfcd82121a93160912dbf2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-e\\geometry-offset\\export\\anatomy.10d",
+      "bytes": 367744,
+      "sha256": "42bcc7c740711d254703f8f9a331a3840b28a4a592ba6fde0594f31be7cdc50e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-e\\geometry-offset\\export\\systemic-arterial-exterior.10d",
+      "bytes": 191168,
+      "sha256": "93c8696a0698d700bc60f625b8feb1bf17d5c935e1abfcf509ffd5d743b6599f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-e\\geometry-offset\\export\\systemic-arterial-lumen-boundary.10d",
+      "bytes": 189824,
+      "sha256": "51c9081740ea2078a9a90305c81b55129144b018e8bd854118ef88c4df270848"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-e\\geometry-offset\\export\\controls\\axial-renal-aortic-ostia.10d",
+      "bytes": 150080,
+      "sha256": "41856f72391a4f37d0dab369ce410fb52cfde295d750b8dac20c83e2dad1962d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-e\\geometry-offset\\export\\controls\\coronal-full-aorto-iliac-tree.10d",
+      "bytes": 143808,
+      "sha256": "42921caa8a38a83c55d1cb2cfdff3b0c59924013a4c243e2e3c566d9c9eede89"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-e\\geometry-offset\\export\\controls\\sagittal-thoracoabdominal-visceral-branches.10d",
+      "bytes": 208384,
+      "sha256": "070871577ae67cdf1d5c2386e894615826d69df61a77281d6fc2afb2435b26e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\strict\\export\\adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.10d",
+      "bytes": 728640,
+      "sha256": "d3254eae628b9f1785f2623954ed3e077336617ee8576664d14976212781bf5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\strict\\export\\anatomy\\anatomy.10d",
+      "bytes": 367744,
+      "sha256": "caba64a2d2475e7336be03d21aa8286a4310b3c98b0cb2e744b4057009c7fbef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\strict\\export\\anatomy\\systemic-arterial-exterior.10d",
+      "bytes": 191168,
+      "sha256": "3427e1d9c7c1f2a60b80a52c349ea18841f42c48ab73e9aa3ae0253b015e785f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\strict\\export\\anatomy\\systemic-arterial-lumen-boundary.10d",
+      "bytes": 189824,
+      "sha256": "5752224880d12d44b3bbf05f7dae6a321c2b574308eecbfc5027dca683ca5253"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\strict\\export\\controls\\axial-renal-aortic-ostia.10d",
+      "bytes": 150080,
+      "sha256": "41856f72391a4f37d0dab369ce410fb52cfde295d750b8dac20c83e2dad1962d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\strict\\export\\controls\\coronal-full-aorto-iliac-tree.10d",
+      "bytes": 143808,
+      "sha256": "42921caa8a38a83c55d1cb2cfdff3b0c59924013a4c243e2e3c566d9c9eede89"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\strict\\export\\controls\\sagittal-thoracoabdominal-visceral-branches.10d",
+      "bytes": 208448,
+      "sha256": "cd74ca3b9e9f32dd1f974f6de2f3f7c0893a97d5babb6103e9f16843cf327dfc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\strict\\export\\motion\\descending-aortic-pulse-inferior.10d",
+      "bytes": 59072,
+      "sha256": "89e667a6fb8db4e868aa41ac32680ec4f6c93c5d4b81c4269c037db3d6484727"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\strict\\export\\motion\\descending-aortic-pulse-middle.10d",
+      "bytes": 59072,
+      "sha256": "781a23a39b7f3305efb7c22a3d6f05d7767c3f4e75fb70dda3f82bdf1b30e65e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\strict\\export\\motion\\descending-aortic-pulse-rest.10d",
+      "bytes": 59072,
+      "sha256": "ed7fa1b4ea4e047d2bf7ae7688d4b89e878f6ea0088d7b5b801446745b4c3c89"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\strict\\export\\motion\\descending-aortic-pulse-superior.10d",
+      "bytes": 58816,
+      "sha256": "50a2299069e6adbb2cef5a2b30f3162cd7a10b3d0e80f9595723e3c8be29fe8b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\strict\\export\\regions\\aortic-pick.10d",
+      "bytes": 258112,
+      "sha256": "b8a441516289738bb432cc6654fd457ffed4bd4ae76b8c8936bb2dfc4bdd9c28"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\strict\\export\\regions\\great-carotid-pick.10d",
+      "bytes": 2006528,
+      "sha256": "089410a1dcba741f7eebf76f00bc2429403c814319f591fa4fb59d22c451604a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\strict\\export\\regions\\renal-pick.10d",
+      "bytes": 1397888,
+      "sha256": "48c699d6e3ab677e3881b0f1e2b7fe982bee2c32af2a522e8cf669a97e481cbf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\strict\\export\\history\\unscored-iliac\\iliac-pick.10d",
+      "bytes": 1064384,
+      "sha256": "79b80343ef6de8751c8be9a138931a1eefa2b879a3498f885d937198a897470f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\strict\\export\\adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2.q42",
+      "bytes": 8362,
+      "sha256": "d98a863d461fc50707b077b7334df1ba427d74e947b063145831460e2476ca9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\strict\\export\\element.q42",
+      "bytes": 8362,
+      "sha256": "0cbbe086184227484e0d0ba809d63ef8df8e4fe59ded61510831c0501145ba12"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-refined\\renal-pick-refine\\export\\sections\\coronal-right-renal-artery-z25mm.json",
+      "bytes": 1390,
+      "sha256": "8d6b46c6c77b58da2e36b50430784b5687de31b6906378745e4e0787d3ffe745"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-refined\\iliac-pick-refine\\export\\sections\\coronal-left-common-iliac-z26mm.json",
+      "bytes": 1389,
+      "sha256": "b22e232393cab11ad15596db23cfebd748bac07b26940df2cb82f33661890d8a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-c\\iliac-pick-refine\\export\\sections\\coronal-left-common-iliac-z26mm.json",
+      "bytes": 1389,
+      "sha256": "6cd0e2b5dc7399369d86ce9fe736df8e9572400ab2b16c7e025ad45c92516b13"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-b\\renal-pick-refine\\export\\sections\\coronal-right-renal-artery-z25mm.json",
+      "bytes": 1390,
+      "sha256": "8d6b46c6c77b58da2e36b50430784b5687de31b6906378745e4e0787d3ffe745"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-b\\iliac-pick-refine\\export\\sections\\coronal-left-common-iliac-z26mm.json",
+      "bytes": 1389,
+      "sha256": "b22e232393cab11ad15596db23cfebd748bac07b26940df2cb82f33661890d8a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-a\\renal-pick\\export\\sections\\coronal-right-renal-artery-z25mm.json",
+      "bytes": 1383,
+      "sha256": "327f3e93b02b088a444c10d714b340094789a6f8c0326f0549bb90ebb73f0049"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-a\\iliac-pick\\export\\sections\\coronal-left-common-iliac-z26mm.json",
+      "bytes": 1383,
+      "sha256": "857883a1e225d9531de644b71d665cbb7b8cf7768074b1b3daa7afa6ca3fd6dc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\native-local-a\\aortic-pick\\export\\sections\\coronal-descending-aorta-z43mm.json",
+      "bytes": 1384,
+      "sha256": "3d6c7a23142de058c6eabb40afbd1e9830dc4a212e9cdd44925426c8bb3e2d5a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3\\canonical\\strict\\export\\history\\unscored-exact-primary\\coronal-full-aorto-iliac-tree.json",
+      "bytes": 1015,
+      "sha256": "c9925b6d974238a18ae40e65c09ad5fc0df94178f7b7ea3ebb4ffb9d482b9ba3"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}

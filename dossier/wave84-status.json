@@ -1,0 +1,9 @@
+{
+  "job": "CARD-ARTERIES",
+  "assetId": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-aortic-root-arch-carotid-subclavian-thoracoabdominal-aorta-celiac-mesenteric-renal-and-iliac-femoral-arterial-tree-skl2:r3",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Native adult teaching systemic arterial tree with a trisinus aortic root, two early coronary approaches, aortic arch with its three great-vessel origins, both common-to-internal/external carotid courses and subclavian continuations, the descending thoracoabdominal aorta, celiac, superior and inferior mesenteric, paired renal origins, and bilateral iliac-to-femoral and profunda continuations.",
+  "openScope": "The teaching crop has finite terminal limits. The three target names denote registered regions of one connected arterial lumen. Full coronary distribution, distal cerebral and limb networks, histology and individualized anatomy remain outside the selected scope. Pulse-wave area modulation is a prescribed engineering demonstration. No pressure, velocity, diagnostic, patient, population, clinical-release, or visitor qualification is inferred. The whole 56-grid is contextual. Its nearest-node replay is positive for 345 out of 396 exact positive ostial witnesses. Each named scoring window has a separately registered signed route and finite teaching cut limits.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave76\\card-systemic-arterial-tree-r3"
+}
